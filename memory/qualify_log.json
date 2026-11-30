@@ -32667,19 +32667,19 @@
     "stage2": {
       "structuralChange": true,
       "confidence": "medium",
-      "comment": "TOPIX新規採用＋AI不動産機能追加で需給・事業両面に材料",
+      "comment": "TOPIX採用決定が需給改善の主因。新機能追加も中長期的プラス材料。",
       "whyCategory": "需給",
       "entryTiming": "day2_watch",
-      "surgeReason": "[需給] TOPIX新規採用による需給インパクトが主因",
+      "surgeReason": "[需給] TOPIX新規採用決定による需給改善期待",
       "stage2Available": true
     },
-    "surgeReason": "[需給] TOPIX新規採用による需給インパクトが主因",
+    "surgeReason": "[需給] TOPIX新規採用決定による需給改善期待",
     "whyCategory": "需給",
     "entryTiming": "day2_watch",
     "qualifyResult": "継続",
     "outcome": null,
     "volume_pattern": "late",
-    "qualifiedAt": "2026-11-28T03:41:10.015987"
+    "qualifiedAt": "2026-11-30T03:06:40.891817"
   },
   {
     "stockCode": "65240",
@@ -32709,19 +32709,19 @@
     "stage2": {
       "structuralChange": true,
       "confidence": "medium",
-      "comment": "26年12月期業績上方修正を好感、決算材料明確",
+      "comment": "3Q累計経常81%増益・通期上方修正。業績好調が明確で継続性あり。",
       "whyCategory": "業績修正",
       "entryTiming": "day2_skip",
-      "surgeReason": "[決算] 26年12月期上方修正を好感した買い",
+      "surgeReason": "[決算] 3Q累計経常81%増益・通期上方修正を好感",
       "stage2Available": true
     },
-    "surgeReason": "[決算] 26年12月期上方修正を好感した買い",
+    "surgeReason": "[決算] 3Q累計経常81%増益・通期上方修正を好感",
     "whyCategory": "業績修正",
     "entryTiming": "day2_skip",
     "qualifyResult": "継続",
     "outcome": null,
     "volume_pattern": "late",
-    "qualifiedAt": "2026-11-28T03:41:10.015997"
+    "qualifiedAt": "2026-11-30T03:06:40.891836"
   },
   {
     "stockCode": "66170",
@@ -32749,21 +32749,21 @@
       "reason": "急騰後データなし（最新日）→ 保留通過"
     },
     "stage2": {
-      "structuralChange": true,
-      "confidence": "medium",
-      "comment": "東電HD10兆円AIインフラ投資報道で関連株として物色",
-      "whyCategory": "テーマ相乗り",
-      "entryTiming": "day2_watch",
-      "surgeReason": "[ニュース] 東電HDのAIインフラ10兆円投資報道に乗じた関連株買い",
+      "structuralChange": false,
+      "confidence": "low",
+      "comment": "1Q経常38%増益は既出情報。自社株買い終了開示あり材料やや弱い。",
+      "whyCategory": "自社株買い・増配",
+      "entryTiming": "day2_skip",
+      "surgeReason": "[開示] 自社株買い取得終了開示・1Q増益継続",
       "stage2Available": true
     },
-    "surgeReason": "[ニュース] 東電HDのAIインフラ10兆円投資報道に乗じた関連株買い",
-    "whyCategory": "テーマ相乗り",
-    "entryTiming": "day2_watch",
-    "qualifyResult": "継続",
+    "surgeReason": "[開示] 自社株買い取得終了開示・1Q増益継続",
+    "whyCategory": "自社株買い・増配",
+    "entryTiming": "day2_skip",
+    "qualifyResult": "一時的",
     "outcome": null,
     "volume_pattern": "early",
-    "qualifiedAt": "2026-11-28T03:41:10.015997"
+    "qualifiedAt": "2026-11-30T03:06:40.891838"
   },
   {
     "stockCode": "67870",
@@ -32793,19 +32793,19 @@
     "stage2": {
       "structuralChange": false,
       "confidence": "low",
-      "comment": "明確な材料なし、話題株・動意株として取り上げられのみ",
-      "whyCategory": "不明",
+      "comment": "三菱UFJ系による大量保有報告書提出が需給材料。業績開示は不明。",
+      "whyCategory": "需給",
       "entryTiming": "day2_skip",
-      "surgeReason": "[不明] 材料特定不可・要確認",
+      "surgeReason": "[需給] 三菱UFJ系大量保有報告書提出による需給思惑",
       "stage2Available": true
     },
-    "surgeReason": "[不明] 材料特定不可・要確認",
-    "whyCategory": "不明",
+    "surgeReason": "[需給] 三菱UFJ系大量保有報告書提出による需給思惑",
+    "whyCategory": "需給",
     "entryTiming": "day2_skip",
     "qualifyResult": "一時的",
     "outcome": null,
     "volume_pattern": "early",
-    "qualifiedAt": "2026-11-28T03:41:10.015998"
+    "qualifiedAt": "2026-11-30T03:06:40.891840"
   },
   {
     "stockCode": "58380",
@@ -32835,19 +32835,19 @@
     "stage2": {
       "structuralChange": false,
       "confidence": "low",
-      "comment": "情報漏えいやカード苦戦報道あり、急騰理由と逆方向の材料",
+      "comment": "情報漏えい・カード苦戦でストップ安報道あり。急騰理由と逆行で不明。",
       "whyCategory": "不明",
       "entryTiming": "day2_skip",
-      "surgeReason": "[不明] ネガティブ材料が目立ち急騰理由と乖離・要確認",
+      "surgeReason": "[不明] 材料特定不可・ネガティブ報道と逆行",
       "stage2Available": true
     },
-    "surgeReason": "[不明] ネガティブ材料が目立ち急騰理由と乖離・要確認",
+    "surgeReason": "[不明] 材料特定不可・ネガティブ報道と逆行",
     "whyCategory": "不明",
     "entryTiming": "day2_skip",
     "qualifyResult": "一時的",
     "outcome": null,
     "volume_pattern": "early",
-    "qualifiedAt": "2026-11-28T03:41:10.015999"
+    "qualifiedAt": "2026-11-30T03:06:40.891841"
   },
   {
     "stockCode": "53840",
@@ -32877,19 +32877,19 @@
     "stage2": {
       "structuralChange": false,
       "confidence": "low",
-      "comment": "シンジケートローン契約締結のみで株価急騰の直接材料として弱い",
+      "comment": "シンジケートローン契約締結開示のみ。財務強化材料だが急騰の継続性低い。",
       "whyCategory": "ニュース",
       "entryTiming": "day2_skip",
-      "surgeReason": "[開示] シンジケートローン契約締結開示、急騰材料としては弱い",
+      "surgeReason": "[開示] シンジケートローン契約締結発表",
       "stage2Available": true
     },
-    "surgeReason": "[開示] シンジケートローン契約締結開示、急騰材料としては弱い",
+    "surgeReason": "[開示] シンジケートローン契約締結発表",
     "whyCategory": "ニュース",
     "entryTiming": "day2_skip",
     "qualifyResult": "一時的",
     "outcome": null,
     "volume_pattern": "early",
-    "qualifiedAt": "2026-11-28T03:41:10.015999"
+    "qualifiedAt": "2026-11-30T03:06:40.891842"
   },
   {
     "stockCode": "44750",
@@ -32919,19 +32919,19 @@
     "stage2": {
       "structuralChange": true,
       "confidence": "medium",
-      "comment": "27年9月期営業益18%増見通しでストップ高、業績好感が主因",
+      "comment": "27年9月期営業益18%増見通しでストップ高。SaaS型で成長継続性高い。",
       "whyCategory": "決算",
       "entryTiming": "day2_skip",
-      "surgeReason": "[決算] 27年9月期営業益18%増計画を好感しストップ高",
+      "surgeReason": "[決算] 27年9月期営業益18%増計画でストップ高急騰",
       "stage2Available": true
     },
-    "surgeReason": "[決算] 27年9月期営業益18%増計画を好感しストップ高",
+    "surgeReason": "[決算] 27年9月期営業益18%増計画でストップ高急騰",
     "whyCategory": "決算",
     "entryTiming": "day2_skip",
     "qualifyResult": "継続",
     "outcome": null,
     "volume_pattern": "early",
-    "qualifiedAt": "2026-11-28T03:41:10.016000"
+    "qualifiedAt": "2026-11-30T03:06:40.891844"
   },
   {
     "stockCode": "19450",
@@ -32959,21 +32959,21 @@
       "reason": "急騰後データなし（最新日）→ 保留通過"
     },
     "stage2": {
-      "structuralChange": true,
-      "confidence": "medium",
-      "comment": "上期経常77%増益・7-9月期28%増益と好決算が急騰材料",
+      "structuralChange": false,
+      "confidence": "low",
+      "comment": "上期経常77%増益も親会社が株式一部売却。需給悪化懸念と材料混在。",
       "whyCategory": "決算",
       "entryTiming": "day2_skip",
-      "surgeReason": "[決算] 上期経常77%増益の好決算を好感した買い",
+      "surgeReason": "[決算] 上期経常77%増益も親会社売却による需給懸念",
       "stage2Available": true
     },
-    "surgeReason": "[決算] 上期経常77%増益の好決算を好感した買い",
+    "surgeReason": "[決算] 上期経常77%増益も親会社売却による需給懸念",
     "whyCategory": "決算",
     "entryTiming": "day2_skip",
-    "qualifyResult": "継続",
+    "qualifyResult": "一時的",
     "outcome": null,
     "volume_pattern": "early",
-    "qualifiedAt": "2026-11-28T03:41:10.016003"
+    "qualifiedAt": "2026-11-30T03:06:40.891850"
   },
   {
     "stockCode": "80610",
@@ -33003,19 +33003,19 @@
     "stage2": {
       "structuralChange": true,
       "confidence": "medium",
-      "comment": "東京産業への持分法適用会社化決定＋増収増益・増配予想が材料",
-      "whyCategory": "資本提携・M&A",
-      "entryTiming": "day2_go",
-      "surgeReason": "[開示] 東京産業の持分法適用会社化決定と増配予想が好感",
+      "comment": "増収増益・増配予想＋中計営業利益目標引き上げ。中長期成長シナリオ明確。",
+      "whyCategory": "業績修正",
+      "entryTiming": "day2_skip",
+      "surgeReason": "[ニュース] 増収増益増配・中計営業利益目標引き上げ",
       "stage2Available": true
     },
-    "surgeReason": "[開示] 東京産業の持分法適用会社化決定と増配予想が好感",
-    "whyCategory": "資本提携・M&A",
-    "entryTiming": "day2_go",
+    "surgeReason": "[ニュース] 増収増益増配・中計営業利益目標引き上げ",
+    "whyCategory": "業績修正",
+    "entryTiming": "day2_skip",
     "qualifyResult": "継続",
     "outcome": null,
     "volume_pattern": "early",
-    "qualifiedAt": "2026-11-28T03:41:10.016004"
+    "qualifiedAt": "2026-11-30T03:06:40.891852"
   },
   {
     "stockCode": "67370",
@@ -33045,7 +33045,7 @@
     "stage2": {
       "structuralChange": false,
       "confidence": "low",
-      "comment": "明確な急騰材料なし、アナリストNEUTRAL継続で材料弱い",
+      "comment": "アナリストNEUTRAL継続。急騰の明確な材料なく不明。",
       "whyCategory": "不明",
       "entryTiming": "day2_skip",
       "surgeReason": "[不明] 材料特定不可・要確認",
@@ -33057,7 +33057,7 @@
     "qualifyResult": "一時的",
     "outcome": null,
     "volume_pattern": "late",
-    "qualifiedAt": "2026-11-28T03:41:10.016005"
+    "qualifiedAt": "2026-11-30T03:06:40.891854"
   },
   {
     "stockCode": "59910",
@@ -33087,19 +33087,19 @@
     "stage2": {
       "structuralChange": true,
       "confidence": "medium",
-      "comment": "今期営業益29%増計画でストップ高、HDD・DC関連拡大が材料",
+      "comment": "今期営業益29%増計画・半導体・DC関連拡大でS高。構造的成長期待大。",
       "whyCategory": "決算",
       "entryTiming": "day2_skip",
-      "surgeReason": "[決算] 今期営業益29%増計画・DC関連拡大でストップ高",
+      "surgeReason": "[決算] 今期営業益29%増・半導体DC関連拡大でS高",
       "stage2Available": true
     },
-    "surgeReason": "[決算] 今期営業益29%増計画・DC関連拡大でストップ高",
+    "surgeReason": "[決算] 今期営業益29%増・半導体DC関連拡大でS高",
     "whyCategory": "決算",
     "entryTiming": "day2_skip",
     "qualifyResult": "継続",
     "outcome": null,
     "volume_pattern": "late",
-    "qualifiedAt": "2026-11-28T03:41:10.016005"
+    "qualifiedAt": "2026-11-30T03:06:40.891856"
   },
   {
     "stockCode": "68200",
@@ -33127,21 +33127,21 @@
       "reason": "急騰後データなし（最新日）→ 保留通過"
     },
     "stage2": {
-      "structuralChange": false,
-      "confidence": "low",
-      "comment": "動意株として取り上げられるも明確な急騰材料が確認できない",
-      "whyCategory": "不明",
+      "structuralChange": true,
+      "confidence": "medium",
+      "comment": "中間売上高過去最高更新・防衛通信向け端末開発着手で多面的成長。",
+      "whyCategory": "決算",
       "entryTiming": "day2_skip",
-      "surgeReason": "[不明] 材料特定不可・要確認",
+      "surgeReason": "[決算] 中間売上高過去最高・防衛通信端末開発着手",
       "stage2Available": true
     },
-    "surgeReason": "[不明] 材料特定不可・要確認",
-    "whyCategory": "不明",
+    "surgeReason": "[決算] 中間売上高過去最高・防衛通信端末開発着手",
+    "whyCategory": "決算",
     "entryTiming": "day2_skip",
-    "qualifyResult": "一時的",
+    "qualifyResult": "継続",
     "outcome": null,
     "volume_pattern": "early",
-    "qualifiedAt": "2026-11-28T03:41:10.016006"
+    "qualifiedAt": "2026-11-30T03:06:40.891857"
   },
   {
     "stockCode": "45650",
@@ -33171,19 +33171,19 @@
     "stage2": {
       "structuralChange": true,
       "confidence": "medium",
-      "comment": "1〜9月23億円最終黒字で2年ぶり高値、業績回復が材料",
+      "comment": "1-9月23億円最終黒字・コア営業利益通期目標進捗126%と業績急回復。",
       "whyCategory": "決算",
       "entryTiming": "day2_skip",
-      "surgeReason": "[決算] 1〜9月23億円最終黒字で2年ぶり高値更新",
+      "surgeReason": "[決算] 1-9月最終黒字転換・通期進捗126%で2年ぶり高値",
       "stage2Available": true
     },
-    "surgeReason": "[決算] 1〜9月23億円最終黒字で2年ぶり高値更新",
+    "surgeReason": "[決算] 1-9月最終黒字転換・通期進捗126%で2年ぶり高値",
     "whyCategory": "決算",
     "entryTiming": "day2_skip",
     "qualifyResult": "継続",
     "outcome": null,
     "volume_pattern": "early",
-    "qualifiedAt": "2026-11-28T03:41:10.016006"
+    "qualifiedAt": "2026-11-30T03:06:40.891858"
   },
   {
     "stockCode": "575A0",
@@ -33213,19 +33213,19 @@
     "stage2": {
       "structuralChange": false,
       "confidence": "low",
-      "comment": "株主優待新設・業績予想開示が材料、継続性は限定的",
-      "whyCategory": "自社株買い・増配",
+      "comment": "株主優待新設・業績予想開示が材料。継続性は限定的で過熱感あり。",
+      "whyCategory": "ニュース",
       "entryTiming": "day2_skip",
-      "surgeReason": "[開示] 株主優待新設と業績予想開示が材料、継続性低",
+      "surgeReason": "[ニュース] 株主優待新設・業績予想初開示が材料",
       "stage2Available": true
     },
-    "surgeReason": "[開示] 株主優待新設と業績予想開示が材料、継続性低",
-    "whyCategory": "自社株買い・増配",
+    "surgeReason": "[ニュース] 株主優待新設・業績予想初開示が材料",
+    "whyCategory": "ニュース",
     "entryTiming": "day2_skip",
     "qualifyResult": "一時的",
     "outcome": null,
     "volume_pattern": "early",
-    "qualifiedAt": "2026-11-28T03:41:10.016007"
+    "qualifiedAt": "2026-11-30T03:06:40.891859"
   },
   {
     "stockCode": "63610",
@@ -33254,20 +33254,20 @@
     },
     "stage2": {
       "structuralChange": true,
-      "confidence": "low",
-      "comment": "米系証券が強気継続・目標株価引き上げで上値追い継続",
+      "confidence": "medium",
+      "comment": "米系証券が目標株価大幅引き上げ・強気継続。収益拡大評価で上値追い。",
       "whyCategory": "ニュース",
-      "entryTiming": "day2_skip",
-      "surgeReason": "[ニュース] 米系証券による強気継続・目標株価引き上げが材料",
+      "entryTiming": "day2_watch",
+      "surgeReason": "[ニュース] 米系証券目標株価大幅引き上げ・強気継続評価",
       "stage2Available": true
     },
-    "surgeReason": "[ニュース] 米系証券による強気継続・目標株価引き上げが材料",
+    "surgeReason": "[ニュース] 米系証券目標株価大幅引き上げ・強気継続評価",
     "whyCategory": "ニュース",
-    "entryTiming": "day2_skip",
+    "entryTiming": "day2_watch",
     "qualifyResult": "継続",
     "outcome": null,
     "volume_pattern": "early",
-    "qualifiedAt": "2026-11-28T03:41:10.016007"
+    "qualifiedAt": "2026-11-30T03:06:40.891860"
   },
   {
     "stockCode": "256A0",
@@ -33309,7 +33309,7 @@
     "qualifyResult": "様子見",
     "outcome": null,
     "volume_pattern": "early",
-    "qualifiedAt": "2026-11-28T03:41:10.016008"
+    "qualifiedAt": "2026-11-30T03:06:40.891861"
   },
   {
     "stockCode": "95020",
@@ -33351,7 +33351,7 @@
     "qualifyResult": "様子見",
     "outcome": null,
     "volume_pattern": "early",
-    "qualifiedAt": "2026-11-28T03:41:10.016008"
+    "qualifiedAt": "2026-11-30T03:06:40.891865"
   },
   {
     "stockCode": "71020",
@@ -33393,7 +33393,7 @@
     "qualifyResult": "様子見",
     "outcome": null,
     "volume_pattern": "early",
-    "qualifiedAt": "2026-11-28T03:41:10.016009"
+    "qualifiedAt": "2026-11-30T03:06:40.891866"
   },
   {
     "stockCode": "41160",
@@ -33435,6 +33435,6 @@
     "qualifyResult": "様子見",
     "outcome": null,
     "volume_pattern": "early",
-    "qualifiedAt": "2026-11-28T03:41:10.016010"
+    "qualifiedAt": "2026-11-30T03:06:40.891867"
   }
 ]
