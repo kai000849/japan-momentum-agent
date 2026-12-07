@@ -32455,21 +32455,21 @@
       "reason": "急騰後データなし（最新日）→ 保留通過"
     },
     "stage2": {
-      "structuralChange": false,
-      "confidence": "low",
-      "comment": "急騰理由不明。フィスコ記事に言及あるも具体的材料特定不可",
-      "whyCategory": "不明",
-      "entryTiming": "day2_skip",
-      "surgeReason": "[不明] 材料特定不可・要確認",
+      "structuralChange": true,
+      "confidence": "medium",
+      "comment": "量子コンピュータによる暗号攻撃懸念で認証局関連として注目集中",
+      "whyCategory": "テーマ相乗り",
+      "entryTiming": "day2_watch",
+      "surgeReason": "[ニュース] 量子暗号攻撃報道で認証局関連として急騰・テーマ性強い",
       "stage2Available": true
     },
-    "surgeReason": "[不明] 材料特定不可・要確認",
-    "whyCategory": "不明",
-    "entryTiming": "day2_skip",
-    "qualifyResult": "一時的",
+    "surgeReason": "[ニュース] 量子暗号攻撃報道で認証局関連として急騰・テーマ性強い",
+    "whyCategory": "テーマ相乗り",
+    "entryTiming": "day2_watch",
+    "qualifyResult": "継続",
     "outcome": null,
     "volume_pattern": "late",
-    "qualifiedAt": "2026-12-05T03:13:32.447326"
+    "qualifiedAt": "2026-12-07T03:01:00.708501"
   },
   {
     "stockCode": "36870",
@@ -32499,19 +32499,19 @@
     "stage2": {
       "structuralChange": false,
       "confidence": "low",
-      "comment": "米政府の耐量子暗号移行勧告を材料に量子コンピュータ関連としてテーマ買い",
+      "comment": "米国量子コンピュータ関連銘柄高を受けたテーマ相乗り物色",
       "whyCategory": "テーマ相乗り",
       "entryTiming": "day2_skip",
-      "surgeReason": "[ニュース] 米政府耐量子暗号勧告支持でテーマ買い",
+      "surgeReason": "[ニュース] 米量子コンピュータ関連株高波及のテーマ相乗り",
       "stage2Available": true
     },
-    "surgeReason": "[ニュース] 米政府耐量子暗号勧告支持でテーマ買い",
+    "surgeReason": "[ニュース] 米量子コンピュータ関連株高波及のテーマ相乗り",
     "whyCategory": "テーマ相乗り",
     "entryTiming": "day2_skip",
     "qualifyResult": "一時的",
     "outcome": null,
     "volume_pattern": "late",
-    "qualifiedAt": "2026-12-05T03:13:32.447338"
+    "qualifiedAt": "2026-12-07T03:01:00.708526"
   },
   {
     "stockCode": "36970",
@@ -32539,21 +32539,21 @@
       "reason": "急騰後データなし（最新日）→ 保留通過"
     },
     "stage2": {
-      "structuralChange": true,
-      "confidence": "medium",
-      "comment": "AIテストソリューション発表・証券目標株価引き上げで年初来高値更新",
-      "whyCategory": "ニュース",
-      "entryTiming": "day2_watch",
-      "surgeReason": "[ニュース] AIテストSL発表・目標株価引き上げで高値更新",
+      "structuralChange": false,
+      "confidence": "low",
+      "comment": "日経225構成銘柄として値上がり率トップ、明確な個別材料不明",
+      "whyCategory": "不明",
+      "entryTiming": "day2_skip",
+      "surgeReason": "[不明] 材料特定不可・要確認",
       "stage2Available": true
     },
-    "surgeReason": "[ニュース] AIテストSL発表・目標株価引き上げで高値更新",
-    "whyCategory": "ニュース",
-    "entryTiming": "day2_watch",
-    "qualifyResult": "継続",
+    "surgeReason": "[不明] 材料特定不可・要確認",
+    "whyCategory": "不明",
+    "entryTiming": "day2_skip",
+    "qualifyResult": "一時的",
     "outcome": null,
     "volume_pattern": "early",
-    "qualifiedAt": "2026-12-05T03:13:32.447339"
+    "qualifiedAt": "2026-12-07T03:01:00.708528"
   },
   {
     "stockCode": "80570",
@@ -32582,20 +32582,20 @@
     },
     "stage2": {
       "structuralChange": false,
-      "confidence": "medium",
-      "comment": "1Q決算開示が材料。内容次第だが開示ベースで判断",
+      "confidence": "low",
+      "comment": "1Q決算短信開示が材料だが内容詳細不明、継続性判断困難",
       "whyCategory": "決算",
-      "entryTiming": "day2_skip",
-      "surgeReason": "[決算] 1Q決算短信開示が材料",
+      "entryTiming": "day2_watch",
+      "surgeReason": "[決算] 2027年7月期第1四半期決算短信開示が材料",
       "stage2Available": true
     },
-    "surgeReason": "[決算] 1Q決算短信開示が材料",
+    "surgeReason": "[決算] 2027年7月期第1四半期決算短信開示が材料",
     "whyCategory": "決算",
-    "entryTiming": "day2_skip",
+    "entryTiming": "day2_watch",
     "qualifyResult": "一時的",
     "outcome": null,
     "volume_pattern": "late",
-    "qualifiedAt": "2026-12-05T03:13:32.447340"
+    "qualifiedAt": "2026-12-07T03:01:00.708529"
   },
   {
     "stockCode": "39150",
@@ -32625,19 +32625,19 @@
     "stage2": {
       "structuralChange": false,
       "confidence": "low",
-      "comment": "クラウド関連好調・営業利益率改善期待の特集記事が材料も具体性薄い",
-      "whyCategory": "ニュース",
+      "comment": "出来高ランクイン報道のみで個別材料特定不可",
+      "whyCategory": "不明",
       "entryTiming": "day2_skip",
-      "surgeReason": "[ニュース] クラウド好調・利益率改善期待の特集記事",
+      "surgeReason": "[不明] 材料特定不可・要確認",
       "stage2Available": true
     },
-    "surgeReason": "[ニュース] クラウド好調・利益率改善期待の特集記事",
-    "whyCategory": "ニュース",
+    "surgeReason": "[不明] 材料特定不可・要確認",
+    "whyCategory": "不明",
     "entryTiming": "day2_skip",
     "qualifyResult": "一時的",
     "outcome": null,
     "volume_pattern": "late",
-    "qualifiedAt": "2026-12-05T03:13:32.447342"
+    "qualifiedAt": "2026-12-07T03:01:00.708531"
   },
   {
     "stockCode": "23260",
@@ -32666,20 +32666,20 @@
     },
     "stage2": {
       "structuralChange": false,
-      "confidence": "medium",
-      "comment": "SBIが目標株価引き上げ・公共向け特需更新需要を評価",
+      "confidence": "low",
+      "comment": "SBIが目標株価引き上げも、決算未達・不正アクセス発覚で上値重い",
       "whyCategory": "ニュース",
-      "entryTiming": "day2_watch",
-      "surgeReason": "[ニュース] SBI目標株価引き上げ・公共特需評価",
+      "entryTiming": "day2_skip",
+      "surgeReason": "[ニュース] SBI目標株価引き上げも不正アクセス・決算未達で材料混在",
       "stage2Available": true
     },
-    "surgeReason": "[ニュース] SBI目標株価引き上げ・公共特需評価",
+    "surgeReason": "[ニュース] SBI目標株価引き上げも不正アクセス・決算未達で材料混在",
     "whyCategory": "ニュース",
-    "entryTiming": "day2_watch",
+    "entryTiming": "day2_skip",
     "qualifyResult": "一時的",
     "outcome": null,
     "volume_pattern": "early",
-    "qualifiedAt": "2026-12-05T03:13:32.447343"
+    "qualifiedAt": "2026-12-07T03:01:00.708532"
   },
   {
     "stockCode": "31320",
@@ -32709,19 +32709,19 @@
     "stage2": {
       "structuralChange": false,
       "confidence": "low",
-      "comment": "大株主保有5%未満減少報告・需給要因の可能性あるが材料弱い",
+      "comment": "自社株買い取得終了・大株主保有減少で需給要因、材料弱い",
       "whyCategory": "需給",
       "entryTiming": "day2_skip",
-      "surgeReason": "[需給] 大株主保有減少報告、材料特定困難",
+      "surgeReason": "[需給] 自社株買い取得終了と大株主保有減少の需給材料",
       "stage2Available": true
     },
-    "surgeReason": "[需給] 大株主保有減少報告、材料特定困難",
+    "surgeReason": "[需給] 自社株買い取得終了と大株主保有減少の需給材料",
     "whyCategory": "需給",
     "entryTiming": "day2_skip",
     "qualifyResult": "一時的",
     "outcome": null,
     "volume_pattern": "early",
-    "qualifiedAt": "2026-12-05T03:13:32.447344"
+    "qualifiedAt": "2026-12-07T03:01:00.708534"
   },
   {
     "stockCode": "98310",
@@ -32749,21 +32749,21 @@
       "reason": "急騰後データなし（最新日）→ 保留通過"
     },
     "stage2": {
-      "structuralChange": false,
+      "structuralChange": true,
       "confidence": "medium",
-      "comment": "18年ぶり高値圏・低収益資産売却や株主還元拡大期待の特集記事",
+      "comment": "18年ぶり高値圏、低収益資産売却・株主還元拡大期待で構造変化の可能性",
       "whyCategory": "ニュース",
-      "entryTiming": "day2_skip",
-      "surgeReason": "[ニュース] 18年ぶり高値・資産売却・株主還元拡大期待",
+      "entryTiming": "day2_watch",
+      "surgeReason": "[ニュース] 低収益資産売却・株主還元拡大期待で18年ぶり高値圏",
       "stage2Available": true
     },
-    "surgeReason": "[ニュース] 18年ぶり高値・資産売却・株主還元拡大期待",
+    "surgeReason": "[ニュース] 低収益資産売却・株主還元拡大期待で18年ぶり高値圏",
     "whyCategory": "ニュース",
-    "entryTiming": "day2_skip",
-    "qualifyResult": "一時的",
+    "entryTiming": "day2_watch",
+    "qualifyResult": "継続",
     "outcome": null,
     "volume_pattern": "early",
-    "qualifiedAt": "2026-12-05T03:13:32.447348"
+    "qualifiedAt": "2026-12-07T03:01:00.708539"
   },
   {
     "stockCode": "97420",
@@ -32793,7 +32793,7 @@
     "stage2": {
       "structuralChange": false,
       "confidence": "low",
-      "comment": "明確な急騰材料特定不可。話題株に言及あるのみ",
+      "comment": "話題株ピックアップ掲載のみ、個別の明確な急騰材料不明",
       "whyCategory": "不明",
       "entryTiming": "day2_skip",
       "surgeReason": "[不明] 材料特定不可・要確認",
@@ -32805,7 +32805,7 @@
     "qualifyResult": "一時的",
     "outcome": null,
     "volume_pattern": "late",
-    "qualifiedAt": "2026-12-05T03:13:32.447350"
+    "qualifiedAt": "2026-12-07T03:01:00.708542"
   },
   {
     "stockCode": "38540",
@@ -32835,19 +32835,19 @@
     "stage2": {
       "structuralChange": false,
       "confidence": "low",
-      "comment": "翌日決算発表予定が材料視された可能性。内容未確認",
+      "comment": "決算発表予定銘柄として注目、内容未開示で継続性不明",
       "whyCategory": "決算",
-      "entryTiming": "day2_skip",
-      "surgeReason": "[決算] 翌日決算発表予定を先取りした可能性",
+      "entryTiming": "day2_watch",
+      "surgeReason": "[決算] 決算発表予定銘柄として事前物色の可能性",
       "stage2Available": true
     },
-    "surgeReason": "[決算] 翌日決算発表予定を先取りした可能性",
+    "surgeReason": "[決算] 決算発表予定銘柄として事前物色の可能性",
     "whyCategory": "決算",
-    "entryTiming": "day2_skip",
+    "entryTiming": "day2_watch",
     "qualifyResult": "一時的",
     "outcome": null,
     "volume_pattern": "early",
-    "qualifiedAt": "2026-12-05T03:13:32.447351"
+    "qualifiedAt": "2026-12-07T03:01:00.708543"
   },
   {
     "stockCode": "40530",
@@ -32877,19 +32877,19 @@
     "stage2": {
       "structuralChange": false,
       "confidence": "low",
-      "comment": "株主優待拡充・Amazonギフトカード交換可能化が材料の可能性",
-      "whyCategory": "不明",
+      "comment": "株主優待拡充ニュースあるも上場維持基準改善期間中で材料弱い",
+      "whyCategory": "ニュース",
       "entryTiming": "day2_skip",
-      "surgeReason": "[不明] 材料特定不可・要確認",
+      "surgeReason": "[ニュース] 株主優待拡充も上場維持基準改善期間中でリスク大",
       "stage2Available": true
     },
-    "surgeReason": "[不明] 材料特定不可・要確認",
-    "whyCategory": "不明",
+    "surgeReason": "[ニュース] 株主優待拡充も上場維持基準改善期間中でリスク大",
+    "whyCategory": "ニュース",
     "entryTiming": "day2_skip",
     "qualifyResult": "一時的",
     "outcome": null,
     "volume_pattern": "early",
-    "qualifiedAt": "2026-12-05T03:13:32.447352"
+    "qualifiedAt": "2026-12-07T03:01:00.708545"
   },
   {
     "stockCode": "39680",
@@ -32919,19 +32919,19 @@
     "stage2": {
       "structuralChange": true,
       "confidence": "medium",
-      "comment": "3Q営業利益倍増・通期上方修正・増配の開示が材料",
+      "comment": "3Q営業利益倍増・通期上方修正・増配の三重材料で構造変化の兆し",
       "whyCategory": "業績修正",
-      "entryTiming": "day2_skip",
-      "surgeReason": "[開示] 3Q営業利益倍増・通期上方修正・増配発表",
+      "entryTiming": "day2_watch",
+      "surgeReason": "[決算] 3Q営業利益倍増・通期上方修正・増配の三重好材料",
       "stage2Available": true
     },
-    "surgeReason": "[開示] 3Q営業利益倍増・通期上方修正・増配発表",
+    "surgeReason": "[決算] 3Q営業利益倍増・通期上方修正・増配の三重好材料",
     "whyCategory": "業績修正",
-    "entryTiming": "day2_skip",
+    "entryTiming": "day2_watch",
     "qualifyResult": "継続",
     "outcome": null,
     "volume_pattern": "early",
-    "qualifiedAt": "2026-12-05T03:13:32.447353"
+    "qualifiedAt": "2026-12-07T03:01:00.708546"
   },
   {
     "stockCode": "94010",
@@ -32961,19 +32961,19 @@
     "stage2": {
       "structuralChange": false,
       "confidence": "medium",
-      "comment": "投資有価証券売却益・業績上方修正・自社株買い・増配の複合材料",
+      "comment": "投資有価証券売却で特別利益・業績修正・自社株買い・増配の複合材料",
       "whyCategory": "自社株買い・増配",
       "entryTiming": "day2_skip",
-      "surgeReason": "[開示] 業績上方修正・自社株買い・増配の複合材料",
+      "surgeReason": "[開示] 有価証券売却益・業績修正・自社株買い・増配の複合開示",
       "stage2Available": true
     },
-    "surgeReason": "[開示] 業績上方修正・自社株買い・増配の複合材料",
+    "surgeReason": "[開示] 有価証券売却益・業績修正・自社株買い・増配の複合開示",
     "whyCategory": "自社株買い・増配",
     "entryTiming": "day2_skip",
     "qualifyResult": "一時的",
     "outcome": null,
     "volume_pattern": "early",
-    "qualifiedAt": "2026-12-05T03:13:32.447354"
+    "qualifiedAt": "2026-12-07T03:01:00.708550"
   },
   {
     "stockCode": "74830",
@@ -33003,19 +33003,19 @@
     "stage2": {
       "structuralChange": false,
       "confidence": "low",
-      "comment": "中間売上高過去最高・2期連続最高益・増配継続が材料",
+      "comment": "中間売上高過去最高も純利益減、2次中計発表で上値限定的",
       "whyCategory": "決算",
       "entryTiming": "day2_skip",
-      "surgeReason": "[決算] 中間売上高過去最高・2期連続最高益・増配",
+      "surgeReason": "[決算] 中間売上過去最高も純利益減・中計発表で材料混在",
       "stage2Available": true
     },
-    "surgeReason": "[決算] 中間売上高過去最高・2期連続最高益・増配",
+    "surgeReason": "[決算] 中間売上過去最高も純利益減・中計発表で材料混在",
     "whyCategory": "決算",
     "entryTiming": "day2_skip",
     "qualifyResult": "一時的",
     "outcome": null,
     "volume_pattern": "early",
-    "qualifiedAt": "2026-12-05T03:13:32.447356"
+    "qualifiedAt": "2026-12-07T03:01:00.708551"
   },
   {
     "stockCode": "43070",
@@ -33045,19 +33045,19 @@
     "stage2": {
       "structuralChange": false,
       "confidence": "low",
-      "comment": "米系大手証券が目標株価8000円に引き上げ・サイバーセキュリティテーマ",
-      "whyCategory": "ニュース",
+      "comment": "サイバーセキュリティ関連として米国株高波及のテーマ物色",
+      "whyCategory": "テーマ相乗り",
       "entryTiming": "day2_skip",
-      "surgeReason": "[ニュース] 米系証券目標株価引き上げ・サイバー関連テーマ",
+      "surgeReason": "[ニュース] 米国サイバーセキュリティ株高波及のテーマ相乗り物色",
       "stage2Available": true
     },
-    "surgeReason": "[ニュース] 米系証券目標株価引き上げ・サイバー関連テーマ",
-    "whyCategory": "ニュース",
+    "surgeReason": "[ニュース] 米国サイバーセキュリティ株高波及のテーマ相乗り物色",
+    "whyCategory": "テーマ相乗り",
     "entryTiming": "day2_skip",
     "qualifyResult": "一時的",
     "outcome": null,
     "volume_pattern": "early",
-    "qualifiedAt": "2026-12-05T03:13:32.447357"
+    "qualifiedAt": "2026-12-07T03:01:00.708553"
   },
   {
     "stockCode": "69470",
@@ -33099,7 +33099,7 @@
     "qualifyResult": "様子見",
     "outcome": null,
     "volume_pattern": "early",
-    "qualifiedAt": "2026-12-05T03:13:32.447358"
+    "qualifiedAt": "2026-12-07T03:01:00.708554"
   },
   {
     "stockCode": "43730",
@@ -33141,7 +33141,7 @@
     "qualifyResult": "様子見",
     "outcome": null,
     "volume_pattern": "early",
-    "qualifiedAt": "2026-12-05T03:13:32.447359"
+    "qualifiedAt": "2026-12-07T03:01:00.708555"
   },
   {
     "stockCode": "30400",
@@ -33183,6 +33183,6 @@
     "qualifyResult": "様子見",
     "outcome": null,
     "volume_pattern": "early",
-    "qualifiedAt": "2026-12-05T03:13:32.447362"
+    "qualifiedAt": "2026-12-07T03:01:00.708556"
   }
 ]
