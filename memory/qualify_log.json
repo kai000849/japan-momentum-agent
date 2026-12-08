@@ -33465,19 +33465,19 @@
     "stage2": {
       "structuralChange": false,
       "confidence": "medium",
-      "comment": "KKRが全株売却完了、需給イベント終了でむしろ上値は限定的",
+      "comment": "KKRが全株売却完了、需給イベント終了で上昇も継続性は不明",
       "whyCategory": "需給",
-      "entryTiming": "day2_skip",
-      "surgeReason": "[需給] KKRが全株売却完了、成功投資と評価も需給イベント一巡",
+      "entryTiming": "day2_watch",
+      "surgeReason": "[需給] KKR全株売却完了で需給改善・オーバーハング解消期待",
       "stage2Available": true
     },
-    "surgeReason": "[需給] KKRが全株売却完了、成功投資と評価も需給イベント一巡",
+    "surgeReason": "[需給] KKR全株売却完了で需給改善・オーバーハング解消期待",
     "whyCategory": "需給",
-    "entryTiming": "day2_skip",
+    "entryTiming": "day2_watch",
     "qualifyResult": "一時的",
     "outcome": null,
     "volume_pattern": "early",
-    "qualifiedAt": "2026-12-08T07:26:45.889903"
+    "qualifiedAt": "2026-12-08T21:39:43.980978"
   },
   {
     "stockCode": "36320",
@@ -33507,18 +33507,18 @@
     "stage2": {
       "structuralChange": false,
       "confidence": "low",
-      "comment": "増配2期連続・配当利回り5.8%は評価されるが継続性は不透明",
+      "comment": "2期連続増配・配当利回り5.8%発表が材料も株価インパクト限定的",
       "whyCategory": "自社株買い・増配",
       "entryTiming": "day2_skip",
-      "surgeReason": "[開示] 2期連続増配・配当利回り5.8%、ロゴ変更で企業姿勢示す",
+      "surgeReason": "[開示] 2期連続増配・配当利回り5.8%発表も勝率低カテゴリ",
       "stage2Available": true
     },
-    "surgeReason": "[開示] 2期連続増配・配当利回り5.8%、ロゴ変更で企業姿勢示す",
+    "surgeReason": "[開示] 2期連続増配・配当利回り5.8%発表も勝率低カテゴリ",
     "whyCategory": "自社株買い・増配",
     "entryTiming": "day2_skip",
     "qualifyResult": "一時的",
     "outcome": null,
     "volume_pattern": "early",
-    "qualifiedAt": "2026-12-08T07:26:45.889918"
+    "qualifiedAt": "2026-12-08T21:39:43.980995"
   }
 ]
