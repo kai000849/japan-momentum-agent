@@ -352262,7 +352262,18 @@
     "rsi14": 69.93,
     "return_20d_signal": 25.62,
     "score": 99.1,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.374274",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 3725.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 3632.0,
+      "return_20d": -2.5,
+      "max_drawdown_20d": -5.29,
+      "trend_maintained": false
+    },
     "loggedAt": "2026-11-10T17:20:12.443882"
   },
   {
@@ -352279,7 +352290,18 @@
     "rsi14": 70.81,
     "return_20d_signal": 24.56,
     "score": 97.93,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.379549",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 3830.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 4275.0,
+      "return_20d": 11.62,
+      "max_drawdown_20d": -0.13,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.443906"
   },
   {
@@ -352296,7 +352318,18 @@
     "rsi14": 71.96,
     "return_20d_signal": 9.84,
     "score": 95.42,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.384736",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 2319.5,
+      "exitDate": "2026-12-09",
+      "exitPrice": 2409.5,
+      "return_20d": 3.88,
+      "max_drawdown_20d": -2.09,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.443911"
   },
   {
@@ -352313,7 +352346,18 @@
     "rsi14": 69.18,
     "return_20d_signal": 17.38,
     "score": 93.61,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.389810",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 3680.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 3840.0,
+      "return_20d": 4.35,
+      "max_drawdown_20d": -4.48,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.443920"
   },
   {
@@ -352330,7 +352374,18 @@
     "rsi14": 69.42,
     "return_20d_signal": 25.32,
     "score": 93.01,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.394872",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 28620.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 31970.0,
+      "return_20d": 11.71,
+      "max_drawdown_20d": -2.73,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.443923"
   },
   {
@@ -352347,7 +352402,18 @@
     "rsi14": 64.99,
     "return_20d_signal": 13.45,
     "score": 92.94,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.399934",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 1483.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 1545.0,
+      "return_20d": 4.18,
+      "max_drawdown_20d": -0.47,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.443927"
   },
   {
@@ -352364,7 +352430,18 @@
     "rsi14": 67.57,
     "return_20d_signal": 19.98,
     "score": 92.78,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.405100",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 2380.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 2436.5,
+      "return_20d": 2.37,
+      "max_drawdown_20d": -2.86,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.443930"
   },
   {
@@ -352381,7 +352458,18 @@
     "rsi14": 69.7,
     "return_20d_signal": 18.77,
     "score": 92.42,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.410183",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 2977.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 2862.5,
+      "return_20d": -3.85,
+      "max_drawdown_20d": -9.44,
+      "trend_maintained": false
+    },
     "loggedAt": "2026-11-10T17:20:12.443937"
   },
   {
@@ -352398,7 +352486,18 @@
     "rsi14": 70.92,
     "return_20d_signal": 41.92,
     "score": 92.25,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.415201",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 12170.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 15525.0,
+      "return_20d": 27.57,
+      "max_drawdown_20d": -6.53,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.443941"
   },
   {
@@ -352415,7 +352514,18 @@
     "rsi14": 67.55,
     "return_20d_signal": 22.31,
     "score": 91.53,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.420293",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 1530.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 1457.0,
+      "return_20d": -4.77,
+      "max_drawdown_20d": -7.32,
+      "trend_maintained": false
+    },
     "loggedAt": "2026-11-10T17:20:12.443944"
   },
   {
@@ -352432,7 +352542,18 @@
     "rsi14": 69.9,
     "return_20d_signal": 14.36,
     "score": 91.47,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.425348",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 1412.5,
+      "exitDate": "2026-12-09",
+      "exitPrice": 1466.5,
+      "return_20d": 3.82,
+      "max_drawdown_20d": -4.64,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.443947"
   },
   {
@@ -352449,7 +352570,18 @@
     "rsi14": 66.71,
     "return_20d_signal": 18.91,
     "score": 90.92,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.430412",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 4282.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 4294.0,
+      "return_20d": 0.28,
+      "max_drawdown_20d": -0.65,
+      "trend_maintained": false
+    },
     "loggedAt": "2026-11-10T17:20:12.443950"
   },
   {
@@ -352466,7 +352598,18 @@
     "rsi14": 70.84,
     "return_20d_signal": 14.57,
     "score": 90.11,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.435410",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 3443.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 3473.0,
+      "return_20d": 0.87,
+      "max_drawdown_20d": -0.55,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.443958"
   },
   {
@@ -352483,7 +352626,18 @@
     "rsi14": 65.47,
     "return_20d_signal": 13.21,
     "score": 89.64,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.440491",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 3282.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 3205.0,
+      "return_20d": -2.35,
+      "max_drawdown_20d": -5.09,
+      "trend_maintained": false
+    },
     "loggedAt": "2026-11-10T17:20:12.443962"
   },
   {
@@ -352500,7 +352654,18 @@
     "rsi14": 67.77,
     "return_20d_signal": 11.74,
     "score": 89.28,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.445576",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 1621.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 1475.0,
+      "return_20d": -9.01,
+      "max_drawdown_20d": -11.84,
+      "trend_maintained": false
+    },
     "loggedAt": "2026-11-10T17:20:12.443965"
   },
   {
@@ -352517,7 +352682,18 @@
     "rsi14": 69.37,
     "return_20d_signal": 7.52,
     "score": 89.18,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.450631",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 4360.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 4345.0,
+      "return_20d": -0.34,
+      "max_drawdown_20d": -2.52,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.443968"
   },
   {
@@ -352534,7 +352710,18 @@
     "rsi14": 65.3,
     "return_20d_signal": 21.96,
     "score": 88.73,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.455672",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 5580.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 5770.0,
+      "return_20d": 3.41,
+      "max_drawdown_20d": -10.39,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.443970"
   },
   {
@@ -352551,7 +352738,18 @@
     "rsi14": 65.93,
     "return_20d_signal": 16.92,
     "score": 88.35,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.460742",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 1919.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 1734.0,
+      "return_20d": -9.64,
+      "max_drawdown_20d": -9.8,
+      "trend_maintained": false
+    },
     "loggedAt": "2026-11-10T17:20:12.443973"
   },
   {
@@ -352568,7 +352766,18 @@
     "rsi14": 68.16,
     "return_20d_signal": 9.04,
     "score": 87.93,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.465804",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 920.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 956.0,
+      "return_20d": 3.91,
+      "max_drawdown_20d": -3.48,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.443975"
   },
   {
@@ -352585,7 +352794,18 @@
     "rsi14": 68.15,
     "return_20d_signal": 13.43,
     "score": 87.68,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.470841",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 3235.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 3255.0,
+      "return_20d": 0.62,
+      "max_drawdown_20d": -7.6,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.443978"
   },
   {
@@ -352602,7 +352822,18 @@
     "rsi14": 68.25,
     "return_20d_signal": 20.48,
     "score": 86.93,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.475824",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 6460.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 6410.0,
+      "return_20d": -0.77,
+      "max_drawdown_20d": -5.26,
+      "trend_maintained": false
+    },
     "loggedAt": "2026-11-10T17:20:12.443980"
   },
   {
@@ -352619,7 +352850,18 @@
     "rsi14": 64.58,
     "return_20d_signal": 11.09,
     "score": 86.74,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.480911",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 4280.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 4200.0,
+      "return_20d": -1.87,
+      "max_drawdown_20d": -3.74,
+      "trend_maintained": false
+    },
     "loggedAt": "2026-11-10T17:20:12.443983"
   },
   {
@@ -352636,7 +352878,18 @@
     "rsi14": 68.15,
     "return_20d_signal": 11.39,
     "score": 86.69,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.486030",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 1624.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 1579.0,
+      "return_20d": -2.77,
+      "max_drawdown_20d": -10.68,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.443986"
   },
   {
@@ -352653,7 +352906,18 @@
     "rsi14": 68.73,
     "return_20d_signal": 41.02,
     "score": 86.58,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.491085",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 2600.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 3220.0,
+      "return_20d": 23.85,
+      "max_drawdown_20d": -14.38,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.443990"
   },
   {
@@ -352670,7 +352934,18 @@
     "rsi14": 64.2,
     "return_20d_signal": 16.62,
     "score": 86.44,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.496132",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 4970.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 5272.0,
+      "return_20d": 6.08,
+      "max_drawdown_20d": -2.58,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.443993"
   },
   {
@@ -352687,7 +352962,18 @@
     "rsi14": 69.47,
     "return_20d_signal": 25.96,
     "score": 86.21,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.501170",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 1395.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 1243.0,
+      "return_20d": -10.9,
+      "max_drawdown_20d": -15.2,
+      "trend_maintained": false
+    },
     "loggedAt": "2026-11-10T17:20:12.443995"
   },
   {
@@ -352704,7 +352990,18 @@
     "rsi14": 63.57,
     "return_20d_signal": 16.82,
     "score": 86.13,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.506362",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 3937.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 3926.0,
+      "return_20d": -0.28,
+      "max_drawdown_20d": -2.82,
+      "trend_maintained": false
+    },
     "loggedAt": "2026-11-10T17:20:12.444014"
   },
   {
@@ -352721,7 +353018,18 @@
     "rsi14": 65.98,
     "return_20d_signal": 19.24,
     "score": 86.11,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.511417",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 5401.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 5470.0,
+      "return_20d": 1.28,
+      "max_drawdown_20d": -6.65,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444018"
   },
   {
@@ -352738,7 +353046,18 @@
     "rsi14": 67.69,
     "return_20d_signal": 13.3,
     "score": 85.95,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.516532",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 2323.5,
+      "exitDate": "2026-12-09",
+      "exitPrice": 2328.0,
+      "return_20d": 0.19,
+      "max_drawdown_20d": -5.23,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444021"
   },
   {
@@ -352755,7 +353074,18 @@
     "rsi14": 62.96,
     "return_20d_signal": 13.21,
     "score": 85.1,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.521595",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 3715.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 3591.0,
+      "return_20d": -3.34,
+      "max_drawdown_20d": -8.24,
+      "trend_maintained": false
+    },
     "loggedAt": "2026-11-10T17:20:12.444025"
   },
   {
@@ -352772,7 +353102,18 @@
     "rsi14": 66.99,
     "return_20d_signal": 16.05,
     "score": 84.93,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.526671",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 2280.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 1937.0,
+      "return_20d": -15.04,
+      "max_drawdown_20d": -16.49,
+      "trend_maintained": false
+    },
     "loggedAt": "2026-11-10T17:20:12.444029"
   },
   {
@@ -352789,7 +353130,18 @@
     "rsi14": 64.29,
     "return_20d_signal": 15.96,
     "score": 84.92,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.531706",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 1930.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 1929.5,
+      "return_20d": -0.03,
+      "max_drawdown_20d": -1.3,
+      "trend_maintained": false
+    },
     "loggedAt": "2026-11-10T17:20:12.444031"
   },
   {
@@ -352806,7 +353158,18 @@
     "rsi14": 63.15,
     "return_20d_signal": 15.56,
     "score": 84.88,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.536740",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 5325.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 5250.0,
+      "return_20d": -1.41,
+      "max_drawdown_20d": -9.24,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444033"
   },
   {
@@ -352823,7 +353186,18 @@
     "rsi14": 64.29,
     "return_20d_signal": 13.83,
     "score": 84.81,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.541759",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 1099.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 1086.0,
+      "return_20d": -1.18,
+      "max_drawdown_20d": -5.37,
+      "trend_maintained": false
+    },
     "loggedAt": "2026-11-10T17:20:12.444037"
   },
   {
@@ -352840,7 +353214,18 @@
     "rsi14": 65.81,
     "return_20d_signal": 27.49,
     "score": 84.28,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.546818",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 8600.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 8430.0,
+      "return_20d": -1.98,
+      "max_drawdown_20d": -3.84,
+      "trend_maintained": false
+    },
     "loggedAt": "2026-11-10T17:20:12.444040"
   },
   {
@@ -352857,7 +353242,18 @@
     "rsi14": 63.67,
     "return_20d_signal": 16.71,
     "score": 83.55,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.551868",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 2371.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 2456.0,
+      "return_20d": 3.58,
+      "max_drawdown_20d": -3.99,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444043"
   },
   {
@@ -352874,7 +353270,18 @@
     "rsi14": 65.77,
     "return_20d_signal": 19.24,
     "score": 83.47,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.556949",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 4702.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 5036.0,
+      "return_20d": 7.1,
+      "max_drawdown_20d": -2.53,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444045"
   },
   {
@@ -352891,7 +353298,18 @@
     "rsi14": 64.17,
     "return_20d_signal": 11.2,
     "score": 83.34,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.561986",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 3970.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 4211.0,
+      "return_20d": 6.07,
+      "max_drawdown_20d": -5.04,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444048"
   },
   {
@@ -352908,7 +353326,18 @@
     "rsi14": 63.91,
     "return_20d_signal": 17.3,
     "score": 83.0,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.566985",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 3395.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 3368.0,
+      "return_20d": -0.8,
+      "max_drawdown_20d": -3.09,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444050"
   },
   {
@@ -352925,7 +353354,18 @@
     "rsi14": 63.1,
     "return_20d_signal": 8.84,
     "score": 82.82,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.572009",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 1293.5,
+      "exitDate": "2026-12-09",
+      "exitPrice": 1496.5,
+      "return_20d": 15.69,
+      "max_drawdown_20d": -1.86,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444052"
   },
   {
@@ -352942,7 +353382,18 @@
     "rsi14": 63.64,
     "return_20d_signal": 17.35,
     "score": 82.78,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.577033",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 6179.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 6855.0,
+      "return_20d": 10.94,
+      "max_drawdown_20d": -5.32,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444054"
   },
   {
@@ -352959,7 +353410,18 @@
     "rsi14": 62.9,
     "return_20d_signal": 17.41,
     "score": 82.11,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.582036",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 4495.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 4429.0,
+      "return_20d": -1.47,
+      "max_drawdown_20d": -7.61,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444057"
   },
   {
@@ -352976,7 +353438,18 @@
     "rsi14": 63.96,
     "return_20d_signal": 6.94,
     "score": 81.91,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.587055",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 4633.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 4879.0,
+      "return_20d": 5.31,
+      "max_drawdown_20d": -6.39,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444059"
   },
   {
@@ -352993,7 +353466,18 @@
     "rsi14": 63.53,
     "return_20d_signal": 8.41,
     "score": 81.31,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.592099",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 4232.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 4350.0,
+      "return_20d": 2.79,
+      "max_drawdown_20d": -4.3,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444065"
   },
   {
@@ -353010,7 +353494,18 @@
     "rsi14": 61.5,
     "return_20d_signal": 10.72,
     "score": 80.97,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.597123",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 2744.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 2814.5,
+      "return_20d": 2.57,
+      "max_drawdown_20d": -2.19,
+      "trend_maintained": false
+    },
     "loggedAt": "2026-11-10T17:20:12.444069"
   },
   {
@@ -353027,7 +353522,18 @@
     "rsi14": 62.05,
     "return_20d_signal": 13.99,
     "score": 80.72,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.602166",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 6749.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 7196.0,
+      "return_20d": 6.62,
+      "max_drawdown_20d": -1.29,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444072"
   },
   {
@@ -353044,7 +353550,18 @@
     "rsi14": 60.32,
     "return_20d_signal": 16.62,
     "score": 80.32,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.607165",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 2613.5,
+      "exitDate": "2026-12-09",
+      "exitPrice": 2895.5,
+      "return_20d": 10.79,
+      "max_drawdown_20d": -0.1,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444074"
   },
   {
@@ -353061,7 +353578,18 @@
     "rsi14": 61.29,
     "return_20d_signal": 10.46,
     "score": 80.16,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.612193",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 1630.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 1696.0,
+      "return_20d": 4.05,
+      "max_drawdown_20d": -1.84,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444076"
   },
   {
@@ -353078,7 +353606,18 @@
     "rsi14": 62.36,
     "return_20d_signal": 11.1,
     "score": 79.83,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.617230",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 2771.5,
+      "exitDate": "2026-12-09",
+      "exitPrice": 2746.5,
+      "return_20d": -0.9,
+      "max_drawdown_20d": -4.2,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444079"
   },
   {
@@ -353095,7 +353634,18 @@
     "rsi14": 63.84,
     "return_20d_signal": 15.4,
     "score": 79.72,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.622254",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 6320.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 5480.0,
+      "return_20d": -13.29,
+      "max_drawdown_20d": -14.08,
+      "trend_maintained": false
+    },
     "loggedAt": "2026-11-10T17:20:12.444081"
   },
   {
@@ -353112,7 +353662,18 @@
     "rsi14": 63.24,
     "return_20d_signal": 10.25,
     "score": 78.91,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.627296",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 2184.5,
+      "exitDate": "2026-12-09",
+      "exitPrice": 2148.5,
+      "return_20d": -1.65,
+      "max_drawdown_20d": -4.46,
+      "trend_maintained": false
+    },
     "loggedAt": "2026-11-10T17:20:12.444084"
   },
   {
@@ -353129,7 +353690,18 @@
     "rsi14": 60.97,
     "return_20d_signal": 7.12,
     "score": 78.65,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.632355",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 3915.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 3530.0,
+      "return_20d": -9.83,
+      "max_drawdown_20d": -16.35,
+      "trend_maintained": false
+    },
     "loggedAt": "2026-11-10T17:20:12.444086"
   },
   {
@@ -353146,7 +353718,18 @@
     "rsi14": 62.22,
     "return_20d_signal": 4.67,
     "score": 78.36,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.637390",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 2105.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 1976.0,
+      "return_20d": -6.13,
+      "max_drawdown_20d": -8.98,
+      "trend_maintained": false
+    },
     "loggedAt": "2026-11-10T17:20:12.444088"
   },
   {
@@ -353163,7 +353746,18 @@
     "rsi14": 63.98,
     "return_20d_signal": 15.13,
     "score": 78.34,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.642423",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 5100.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 4158.0,
+      "return_20d": -18.47,
+      "max_drawdown_20d": -20.86,
+      "trend_maintained": false
+    },
     "loggedAt": "2026-11-10T17:20:12.444092"
   },
   {
@@ -353180,7 +353774,18 @@
     "rsi14": 62.16,
     "return_20d_signal": 14.83,
     "score": 78.06,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.647430",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 5200.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 3610.0,
+      "return_20d": -30.58,
+      "max_drawdown_20d": -33.85,
+      "trend_maintained": false
+    },
     "loggedAt": "2026-11-10T17:20:12.444094"
   },
   {
@@ -353197,7 +353802,18 @@
     "rsi14": 62.19,
     "return_20d_signal": 12.36,
     "score": 77.9,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.652532",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 3199.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 3580.0,
+      "return_20d": 11.91,
+      "max_drawdown_20d": -1.34,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444097"
   },
   {
@@ -353214,7 +353830,18 @@
     "rsi14": 60.04,
     "return_20d_signal": 8.51,
     "score": 77.79,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.657551",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 562.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 665.0,
+      "return_20d": 18.33,
+      "max_drawdown_20d": -2.85,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444099"
   },
   {
@@ -353231,7 +353858,18 @@
     "rsi14": 58.6,
     "return_20d_signal": 9.97,
     "score": 77.66,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.662620",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 1741.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 1825.5,
+      "return_20d": 4.85,
+      "max_drawdown_20d": -2.15,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444101"
   },
   {
@@ -353248,7 +353886,18 @@
     "rsi14": 60.94,
     "return_20d_signal": 6.34,
     "score": 77.59,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.667656",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 2616.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 2756.0,
+      "return_20d": 5.35,
+      "max_drawdown_20d": -5.26,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444103"
   },
   {
@@ -353265,7 +353914,18 @@
     "rsi14": 61.87,
     "return_20d_signal": 1.91,
     "score": 77.57,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.672721",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 1442.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 1437.0,
+      "return_20d": -0.35,
+      "max_drawdown_20d": -1.87,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444105"
   },
   {
@@ -353282,7 +353942,18 @@
     "rsi14": 60.67,
     "return_20d_signal": 12.55,
     "score": 77.47,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.677755",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 5806.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 5998.0,
+      "return_20d": 3.31,
+      "max_drawdown_20d": -2.34,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444108"
   },
   {
@@ -353299,7 +353970,18 @@
     "rsi14": 61.04,
     "return_20d_signal": 7.81,
     "score": 77.35,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.682799",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 644.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 649.0,
+      "return_20d": 0.78,
+      "max_drawdown_20d": -4.35,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444110"
   },
   {
@@ -353316,7 +353998,18 @@
     "rsi14": 62.42,
     "return_20d_signal": 8.9,
     "score": 77.11,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.687980",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 2508.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 2242.0,
+      "return_20d": -10.61,
+      "max_drawdown_20d": -10.77,
+      "trend_maintained": false
+    },
     "loggedAt": "2026-11-10T17:20:12.444112"
   },
   {
@@ -353333,7 +354026,18 @@
     "rsi14": 59.79,
     "return_20d_signal": 6.4,
     "score": 76.94,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.693059",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 4988.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 5324.0,
+      "return_20d": 6.74,
+      "max_drawdown_20d": -5.15,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444117"
   },
   {
@@ -353350,7 +354054,18 @@
     "rsi14": 59.76,
     "return_20d_signal": 8.45,
     "score": 76.9,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.698090",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 3600.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 3175.0,
+      "return_20d": -11.81,
+      "max_drawdown_20d": -15.42,
+      "trend_maintained": false
+    },
     "loggedAt": "2026-11-10T17:20:12.444119"
   },
   {
@@ -353367,7 +354082,18 @@
     "rsi14": 59.27,
     "return_20d_signal": 9.49,
     "score": 76.6,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.703078",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 2197.5,
+      "exitDate": "2026-12-09",
+      "exitPrice": 2210.0,
+      "return_20d": 0.57,
+      "max_drawdown_20d": -5.35,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444122"
   },
   {
@@ -353384,7 +354110,18 @@
     "rsi14": 60.2,
     "return_20d_signal": 13.03,
     "score": 76.53,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.708195",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 2770.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 2748.0,
+      "return_20d": -0.79,
+      "max_drawdown_20d": -9.6,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444124"
   },
   {
@@ -353401,7 +354138,18 @@
     "rsi14": 58.2,
     "return_20d_signal": 7.68,
     "score": 76.28,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.713219",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 3000.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 3030.0,
+      "return_20d": 1.0,
+      "max_drawdown_20d": -1.67,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444126"
   },
   {
@@ -353418,7 +354166,18 @@
     "rsi14": 60.01,
     "return_20d_signal": 2.69,
     "score": 76.15,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.718246",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 1803.5,
+      "exitDate": "2026-12-09",
+      "exitPrice": 1825.0,
+      "return_20d": 1.19,
+      "max_drawdown_20d": -6.52,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444128"
   },
   {
@@ -353435,7 +354194,18 @@
     "rsi14": 62.22,
     "return_20d_signal": 5.6,
     "score": 76.05,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.723237",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 2410.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 2409.0,
+      "return_20d": -0.04,
+      "max_drawdown_20d": -2.49,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444130"
   },
   {
@@ -353452,7 +354222,18 @@
     "rsi14": 60.51,
     "return_20d_signal": 7.99,
     "score": 75.64,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.728275",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 1152.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 1178.0,
+      "return_20d": 2.26,
+      "max_drawdown_20d": -6.42,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444132"
   },
   {
@@ -353469,7 +354250,18 @@
     "rsi14": 59.8,
     "return_20d_signal": 11.05,
     "score": 75.47,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.733293",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 3815.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 4024.0,
+      "return_20d": 5.48,
+      "max_drawdown_20d": -0.1,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444134"
   },
   {
@@ -353486,7 +354278,18 @@
     "rsi14": 59.46,
     "return_20d_signal": 10.6,
     "score": 75.45,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.738349",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 1521.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 1352.0,
+      "return_20d": -11.11,
+      "max_drawdown_20d": -16.24,
+      "trend_maintained": false
+    },
     "loggedAt": "2026-11-10T17:20:12.444137"
   },
   {
@@ -353503,7 +354306,18 @@
     "rsi14": 57.95,
     "return_20d_signal": 6.47,
     "score": 74.81,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.743357",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 2149.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 2183.0,
+      "return_20d": 1.58,
+      "max_drawdown_20d": -4.42,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444141"
   },
   {
@@ -353520,7 +354334,18 @@
     "rsi14": 58.96,
     "return_20d_signal": 8.12,
     "score": 74.59,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.748443",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 1795.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 1687.0,
+      "return_20d": -6.02,
+      "max_drawdown_20d": -9.03,
+      "trend_maintained": false
+    },
     "loggedAt": "2026-11-10T17:20:12.444143"
   },
   {
@@ -353537,7 +354362,18 @@
     "rsi14": 60.05,
     "return_20d_signal": 6.35,
     "score": 74.39,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.753437",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 2442.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 2580.0,
+      "return_20d": 5.65,
+      "max_drawdown_20d": -0.45,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444146"
   },
   {
@@ -353554,7 +354390,18 @@
     "rsi14": 61.03,
     "return_20d_signal": 9.95,
     "score": 74.21,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.758483",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 12765.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 12940.0,
+      "return_20d": 1.37,
+      "max_drawdown_20d": -3.33,
+      "trend_maintained": false
+    },
     "loggedAt": "2026-11-10T17:20:12.444150"
   },
   {
@@ -353571,7 +354418,18 @@
     "rsi14": 60.7,
     "return_20d_signal": 4.15,
     "score": 74.12,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.763582",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 1235.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 1270.0,
+      "return_20d": 2.83,
+      "max_drawdown_20d": -2.02,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444152"
   },
   {
@@ -353588,7 +354446,18 @@
     "rsi14": 57.54,
     "return_20d_signal": 5.98,
     "score": 74.07,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.768606",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 1508.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 1453.0,
+      "return_20d": -3.65,
+      "max_drawdown_20d": -7.1,
+      "trend_maintained": false
+    },
     "loggedAt": "2026-11-10T17:20:12.444154"
   },
   {
@@ -353605,7 +354474,18 @@
     "rsi14": 57.55,
     "return_20d_signal": 7.7,
     "score": 73.85,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.773645",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 3050.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 3200.0,
+      "return_20d": 4.92,
+      "max_drawdown_20d": -1.31,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444157"
   },
   {
@@ -353622,7 +354502,18 @@
     "rsi14": 59.96,
     "return_20d_signal": 11.97,
     "score": 73.73,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.778682",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 5820.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 5340.0,
+      "return_20d": -8.25,
+      "max_drawdown_20d": -9.79,
+      "trend_maintained": false
+    },
     "loggedAt": "2026-11-10T17:20:12.444159"
   },
   {
@@ -353639,7 +354530,18 @@
     "rsi14": 60.57,
     "return_20d_signal": 7.83,
     "score": 73.68,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.783777",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 3200.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 3355.0,
+      "return_20d": 4.84,
+      "max_drawdown_20d": 0.0,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444161"
   },
   {
@@ -353656,7 +354558,18 @@
     "rsi14": 58.75,
     "return_20d_signal": 10.45,
     "score": 73.51,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.788908",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 4100.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 4516.0,
+      "return_20d": 10.15,
+      "max_drawdown_20d": -3.02,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444163"
   },
   {
@@ -353673,7 +354586,18 @@
     "rsi14": 61.15,
     "return_20d_signal": 7.02,
     "score": 73.33,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.793919",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 1205.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 1240.0,
+      "return_20d": 2.9,
+      "max_drawdown_20d": -1.41,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444167"
   },
   {
@@ -353690,7 +354614,18 @@
     "rsi14": 61.11,
     "return_20d_signal": 15.18,
     "score": 73.25,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.798955",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 1790.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 1867.0,
+      "return_20d": 4.3,
+      "max_drawdown_20d": -2.79,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444170"
   },
   {
@@ -353707,7 +354642,18 @@
     "rsi14": 57.43,
     "return_20d_signal": 6.57,
     "score": 73.18,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.803984",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 3140.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 2893.0,
+      "return_20d": -7.87,
+      "max_drawdown_20d": -12.68,
+      "trend_maintained": false
+    },
     "loggedAt": "2026-11-10T17:20:12.444172"
   },
   {
@@ -353724,7 +354670,18 @@
     "rsi14": 59.02,
     "return_20d_signal": 7.43,
     "score": 73.13,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.808995",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 3352.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 3540.0,
+      "return_20d": 5.61,
+      "max_drawdown_20d": -4.68,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444175"
   },
   {
@@ -353741,7 +354698,18 @@
     "rsi14": 60.97,
     "return_20d_signal": 11.24,
     "score": 72.78,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.814039",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 1813.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 2023.0,
+      "return_20d": 11.58,
+      "max_drawdown_20d": -0.52,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444177"
   },
   {
@@ -353758,7 +354726,18 @@
     "rsi14": 56.11,
     "return_20d_signal": 9.33,
     "score": 72.58,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.819060",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 2385.5,
+      "exitDate": "2026-12-09",
+      "exitPrice": 2287.0,
+      "return_20d": -4.13,
+      "max_drawdown_20d": -7.52,
+      "trend_maintained": false
+    },
     "loggedAt": "2026-11-10T17:20:12.444179"
   },
   {
@@ -353775,7 +354754,18 @@
     "rsi14": 58.55,
     "return_20d_signal": 4.66,
     "score": 72.56,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.824091",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 1937.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 1815.5,
+      "return_20d": -6.27,
+      "max_drawdown_20d": -10.14,
+      "trend_maintained": false
+    },
     "loggedAt": "2026-11-10T17:20:12.444181"
   },
   {
@@ -353792,7 +354782,18 @@
     "rsi14": 58.76,
     "return_20d_signal": 4.36,
     "score": 72.31,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.829191",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 4217.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 4073.0,
+      "return_20d": -3.41,
+      "max_drawdown_20d": -11.41,
+      "trend_maintained": false
+    },
     "loggedAt": "2026-11-10T17:20:12.444183"
   },
   {
@@ -353809,7 +354810,18 @@
     "rsi14": 57.24,
     "return_20d_signal": 5.43,
     "score": 72.17,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.834227",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 3414.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 3325.0,
+      "return_20d": -2.61,
+      "max_drawdown_20d": -7.7,
+      "trend_maintained": false
+    },
     "loggedAt": "2026-11-10T17:20:12.444185"
   },
   {
@@ -353826,7 +354838,18 @@
     "rsi14": 58.43,
     "return_20d_signal": 4.28,
     "score": 72.14,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.839266",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 2955.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 3020.0,
+      "return_20d": 2.2,
+      "max_drawdown_20d": -2.86,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444187"
   },
   {
@@ -353843,7 +354866,18 @@
     "rsi14": 59.89,
     "return_20d_signal": 4.3,
     "score": 72.05,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.844326",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 4137.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 3837.0,
+      "return_20d": -7.25,
+      "max_drawdown_20d": -19.58,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444191"
   },
   {
@@ -353860,7 +354894,18 @@
     "rsi14": 57.02,
     "return_20d_signal": 10.05,
     "score": 72.03,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.849380",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 4750.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 4965.0,
+      "return_20d": 4.53,
+      "max_drawdown_20d": -1.89,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444195"
   },
   {
@@ -353877,7 +354922,18 @@
     "rsi14": 57.78,
     "return_20d_signal": 5.37,
     "score": 71.72,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.854403",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 2628.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 2545.0,
+      "return_20d": -3.16,
+      "max_drawdown_20d": -5.48,
+      "trend_maintained": false
+    },
     "loggedAt": "2026-11-10T17:20:12.444197"
   },
   {
@@ -353894,7 +354950,18 @@
     "rsi14": 56.41,
     "return_20d_signal": 4.37,
     "score": 71.66,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.859437",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 3212.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 3425.0,
+      "return_20d": 6.63,
+      "max_drawdown_20d": -2.12,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444200"
   },
   {
@@ -353911,7 +354978,18 @@
     "rsi14": 58.21,
     "return_20d_signal": 7.33,
     "score": 71.46,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.864522",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 1813.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 1843.0,
+      "return_20d": 1.65,
+      "max_drawdown_20d": -5.6,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444202"
   },
   {
@@ -353928,7 +355006,18 @@
     "rsi14": 57.36,
     "return_20d_signal": 8.73,
     "score": 71.39,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.869574",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 3876.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 3652.0,
+      "return_20d": -5.78,
+      "max_drawdown_20d": -10.42,
+      "trend_maintained": false
+    },
     "loggedAt": "2026-11-10T17:20:12.444204"
   },
   {
@@ -353945,7 +355034,18 @@
     "rsi14": 60.55,
     "return_20d_signal": 4.69,
     "score": 71.37,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.874598",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 10020.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 10225.0,
+      "return_20d": 2.05,
+      "max_drawdown_20d": -4.12,
+      "trend_maintained": false
+    },
     "loggedAt": "2026-11-10T17:20:12.444206"
   },
   {
@@ -353962,7 +355062,18 @@
     "rsi14": 60.44,
     "return_20d_signal": 5.28,
     "score": 71.23,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.879613",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 835.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 877.0,
+      "return_20d": 5.03,
+      "max_drawdown_20d": -1.92,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444208"
   },
   {
@@ -353979,7 +355090,18 @@
     "rsi14": 56.41,
     "return_20d_signal": 6.42,
     "score": 71.18,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.884666",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 3980.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 4025.0,
+      "return_20d": 1.13,
+      "max_drawdown_20d": -1.88,
+      "trend_maintained": false
+    },
     "loggedAt": "2026-11-10T17:20:12.444210"
   },
   {
@@ -353996,7 +355118,18 @@
     "rsi14": 56.05,
     "return_20d_signal": 9.09,
     "score": 71.02,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.889700",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 7174.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 7245.0,
+      "return_20d": 0.99,
+      "max_drawdown_20d": -5.84,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444213"
   },
   {
@@ -354013,7 +355146,18 @@
     "rsi14": 56.36,
     "return_20d_signal": 5.98,
     "score": 71.0,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.894709",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 1926.5,
+      "exitDate": "2026-12-09",
+      "exitPrice": 1984.0,
+      "return_20d": 2.98,
+      "max_drawdown_20d": -3.66,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444217"
   },
   {
@@ -354030,7 +355174,18 @@
     "rsi14": 58.76,
     "return_20d_signal": 12.66,
     "score": 70.8,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.899805",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 12030.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 12410.0,
+      "return_20d": 3.16,
+      "max_drawdown_20d": -2.33,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444219"
   },
   {
@@ -354047,7 +355202,18 @@
     "rsi14": 56.51,
     "return_20d_signal": 5.73,
     "score": 70.71,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.904896",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 1212.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 1210.0,
+      "return_20d": -0.17,
+      "max_drawdown_20d": -8.5,
+      "trend_maintained": false
+    },
     "loggedAt": "2026-11-10T17:20:12.444221"
   },
   {
@@ -354064,7 +355230,18 @@
     "rsi14": 55.69,
     "return_20d_signal": 8.17,
     "score": 70.53,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.909911",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 5660.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 6060.0,
+      "return_20d": 7.07,
+      "max_drawdown_20d": -4.06,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444223"
   },
   {
@@ -354081,7 +355258,18 @@
     "rsi14": 59.02,
     "return_20d_signal": 5.23,
     "score": 70.41,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.914955",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 4355.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 4520.0,
+      "return_20d": 3.79,
+      "max_drawdown_20d": -2.3,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444226"
   },
   {
@@ -354098,7 +355286,18 @@
     "rsi14": 60.18,
     "return_20d_signal": 3.38,
     "score": 70.2,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.919996",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 2289.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 1891.0,
+      "return_20d": -17.39,
+      "max_drawdown_20d": -20.4,
+      "trend_maintained": false
+    },
     "loggedAt": "2026-11-10T17:20:12.444230"
   },
   {
@@ -354115,7 +355314,18 @@
     "rsi14": 57.47,
     "return_20d_signal": 4.23,
     "score": 70.0,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.925035",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 2820.5,
+      "exitDate": "2026-12-09",
+      "exitPrice": 2863.5,
+      "return_20d": 1.52,
+      "max_drawdown_20d": -2.64,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444232"
   },
   {
@@ -354132,7 +355342,18 @@
     "rsi14": 55.79,
     "return_20d_signal": 6.93,
     "score": 69.36,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.930062",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 4025.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 4245.0,
+      "return_20d": 5.47,
+      "max_drawdown_20d": -4.1,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444234"
   },
   {
@@ -354149,7 +355370,18 @@
     "rsi14": 56.87,
     "return_20d_signal": 5.18,
     "score": 69.03,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.935105",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 1525.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 1585.0,
+      "return_20d": 3.93,
+      "max_drawdown_20d": -3.21,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444236"
   },
   {
@@ -354166,7 +355398,18 @@
     "rsi14": 55.4,
     "return_20d_signal": 3.55,
     "score": 68.8,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.940133",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 3090.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 3205.0,
+      "return_20d": 3.72,
+      "max_drawdown_20d": -6.96,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444239"
   },
   {
@@ -354183,7 +355426,18 @@
     "rsi14": 59.11,
     "return_20d_signal": 3.38,
     "score": 68.7,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.945172",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 3680.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 3435.0,
+      "return_20d": -6.66,
+      "max_drawdown_20d": -7.74,
+      "trend_maintained": false
+    },
     "loggedAt": "2026-11-10T17:20:12.444242"
   },
   {
@@ -354200,7 +355454,18 @@
     "rsi14": 55.24,
     "return_20d_signal": 5.08,
     "score": 68.31,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.950177",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 453.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 463.0,
+      "return_20d": 2.21,
+      "max_drawdown_20d": -4.19,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444244"
   },
   {
@@ -354217,7 +355482,18 @@
     "rsi14": 56.86,
     "return_20d_signal": 4.79,
     "score": 67.91,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.955173",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 1820.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 1807.0,
+      "return_20d": -0.71,
+      "max_drawdown_20d": -3.57,
+      "trend_maintained": true
+    },
     "loggedAt": "2026-11-10T17:20:12.444247"
   },
   {
@@ -354234,7 +355510,18 @@
     "rsi14": 57.36,
     "return_20d_signal": 1.9,
     "score": 67.45,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.960231",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 1125.5,
+      "exitDate": "2026-12-09",
+      "exitPrice": 925.0,
+      "return_20d": -17.81,
+      "max_drawdown_20d": -21.45,
+      "trend_maintained": false
+    },
     "loggedAt": "2026-11-10T17:20:12.444249"
   },
   {
@@ -354251,7 +355538,18 @@
     "rsi14": 55.17,
     "return_20d_signal": 1.98,
     "score": 67.39,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.965376",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 348.7,
+      "exitDate": "2026-12-09",
+      "exitPrice": 342.7,
+      "return_20d": -1.72,
+      "max_drawdown_20d": -2.52,
+      "trend_maintained": false
+    },
     "loggedAt": "2026-11-10T17:20:12.444251"
   },
   {
@@ -354268,7 +355566,18 @@
     "rsi14": 55.64,
     "return_20d_signal": 5.99,
     "score": 67.32,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.970386",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 3140.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 2706.0,
+      "return_20d": -13.82,
+      "max_drawdown_20d": -16.34,
+      "trend_maintained": false
+    },
     "loggedAt": "2026-11-10T17:20:12.444253"
   },
   {
@@ -354285,7 +355594,18 @@
     "rsi14": 55.71,
     "return_20d_signal": 3.12,
     "score": 67.0,
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "recordedAt": "2026-12-10T00:25:07.975416",
+      "signalDate": "2026-11-10",
+      "entryDate": "2026-11-11",
+      "entryPrice": 4465.0,
+      "exitDate": "2026-12-09",
+      "exitPrice": 4120.0,
+      "return_20d": -7.73,
+      "max_drawdown_20d": -13.77,
+      "trend_maintained": false
+    },
     "loggedAt": "2026-11-10T17:20:12.444256"
   },
   {
@@ -372987,5 +374307,872 @@
     "score": 65.0,
     "outcome": null,
     "loggedAt": "2026-12-08T07:26:35.345298"
+  },
+  {
+    "id": "80570_20261209",
+    "stockCode": "80570",
+    "companyName": "内田洋行",
+    "signalDate": "2026-12-09",
+    "close": 2740.0,
+    "ma_gap_5_25": 6.75,
+    "ma_gap_25_75": 5.82,
+    "high52w_ratio": 100.0,
+    "new_high_days": 9,
+    "turnover_trend_ratio": 1.5,
+    "rsi14": 71.75,
+    "return_20d_signal": 11.97,
+    "score": 97.72,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274305"
+  },
+  {
+    "id": "80600_20261209",
+    "stockCode": "80600",
+    "companyName": "キヤノンマーケティングジャパン",
+    "signalDate": "2026-12-09",
+    "close": 4397.0,
+    "ma_gap_5_25": 6.61,
+    "ma_gap_25_75": 5.03,
+    "high52w_ratio": 100.0,
+    "new_high_days": 12,
+    "turnover_trend_ratio": 1.24,
+    "rsi14": 70.85,
+    "return_20d_signal": 14.89,
+    "score": 97.67,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274327"
+  },
+  {
+    "id": "69470_20261209",
+    "stockCode": "69470",
+    "companyName": "図研",
+    "signalDate": "2026-12-09",
+    "close": 5930.0,
+    "ma_gap_5_25": 10.07,
+    "ma_gap_25_75": 1.11,
+    "high52w_ratio": 100.0,
+    "new_high_days": 8,
+    "turnover_trend_ratio": 1.47,
+    "rsi14": 71.66,
+    "return_20d_signal": 16.73,
+    "score": 96.01,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274330"
+  },
+  {
+    "id": "36260_20261209",
+    "stockCode": "36260",
+    "companyName": "ＴＩＳＩ",
+    "signalDate": "2026-12-09",
+    "close": 4714.0,
+    "ma_gap_5_25": 5.17,
+    "ma_gap_25_75": 4.16,
+    "high52w_ratio": 100.0,
+    "new_high_days": 10,
+    "turnover_trend_ratio": 1.27,
+    "rsi14": 70.45,
+    "return_20d_signal": 12.35,
+    "score": 94.95,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274333"
+  },
+  {
+    "id": "76300_20261209",
+    "stockCode": "76300",
+    "companyName": "壱番屋",
+    "signalDate": "2026-12-09",
+    "close": 1239.0,
+    "ma_gap_5_25": 6.22,
+    "ma_gap_25_75": 6.92,
+    "high52w_ratio": 99.84,
+    "new_high_days": 9,
+    "turnover_trend_ratio": 1.22,
+    "rsi14": 71.22,
+    "return_20d_signal": 18.11,
+    "score": 94.09,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274336"
+  },
+  {
+    "id": "47040_20261209",
+    "stockCode": "47040",
+    "companyName": "トレンドマイクロ",
+    "signalDate": "2026-12-09",
+    "close": 8456.0,
+    "ma_gap_5_25": 12.46,
+    "ma_gap_25_75": 9.23,
+    "high52w_ratio": 96.78,
+    "new_high_days": 11,
+    "turnover_trend_ratio": 1.47,
+    "rsi14": 68.51,
+    "return_20d_signal": 26.42,
+    "score": 92.45,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274338"
+  },
+  {
+    "id": "47250_20261209",
+    "stockCode": "47250",
+    "companyName": "ＣＡＣ　Ｈｏｌｄｉｎｇｓ",
+    "signalDate": "2026-12-09",
+    "close": 2048.0,
+    "ma_gap_5_25": 2.09,
+    "ma_gap_25_75": 0.51,
+    "high52w_ratio": 100.0,
+    "new_high_days": 6,
+    "turnover_trend_ratio": 1.5,
+    "rsi14": 68.53,
+    "return_20d_signal": 5.03,
+    "score": 89.64,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274341"
+  },
+  {
+    "id": "28750_20261209",
+    "stockCode": "28750",
+    "companyName": "東洋水産",
+    "signalDate": "2026-12-09",
+    "close": 12120.0,
+    "ma_gap_5_25": 6.75,
+    "ma_gap_25_75": 3.99,
+    "high52w_ratio": 100.0,
+    "new_high_days": 8,
+    "turnover_trend_ratio": 1.14,
+    "rsi14": 68.77,
+    "return_20d_signal": 15.98,
+    "score": 89.08,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274352"
+  },
+  {
+    "id": "45470_20261209",
+    "stockCode": "45470",
+    "companyName": "キッセイ薬品工業",
+    "signalDate": "2026-12-09",
+    "close": 4725.0,
+    "ma_gap_5_25": 11.02,
+    "ma_gap_25_75": 5.35,
+    "high52w_ratio": 99.16,
+    "new_high_days": 8,
+    "turnover_trend_ratio": 1.08,
+    "rsi14": 69.57,
+    "return_20d_signal": 24.83,
+    "score": 88.86,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274357"
+  },
+  {
+    "id": "18730_20261209",
+    "stockCode": "18730",
+    "companyName": "日本ハウスホールディングス",
+    "signalDate": "2026-12-09",
+    "close": 348.0,
+    "ma_gap_5_25": 4.24,
+    "ma_gap_25_75": 2.26,
+    "high52w_ratio": 98.58,
+    "new_high_days": 6,
+    "turnover_trend_ratio": 1.5,
+    "rsi14": 68.46,
+    "return_20d_signal": 9.43,
+    "score": 88.27,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274359"
+  },
+  {
+    "id": "49010_20261209",
+    "stockCode": "49010",
+    "companyName": "富士フイルムホールディングス",
+    "signalDate": "2026-12-09",
+    "close": 3894.0,
+    "ma_gap_5_25": 5.54,
+    "ma_gap_25_75": 6.49,
+    "high52w_ratio": 98.78,
+    "new_high_days": 11,
+    "turnover_trend_ratio": 1.01,
+    "rsi14": 66.69,
+    "return_20d_signal": 12.25,
+    "score": 87.59,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274362"
+  },
+  {
+    "id": "73470_20261209",
+    "stockCode": "73470",
+    "companyName": "マーキュリアホールディングス",
+    "signalDate": "2026-12-09",
+    "close": 832.0,
+    "ma_gap_5_25": 2.53,
+    "ma_gap_25_75": 1.38,
+    "high52w_ratio": 99.4,
+    "new_high_days": 9,
+    "turnover_trend_ratio": 1.1,
+    "rsi14": 66.39,
+    "return_20d_signal": 3.74,
+    "score": 86.26,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274364"
+  },
+  {
+    "id": "23270_20261209",
+    "stockCode": "23270",
+    "companyName": "日鉄ソリューションズ",
+    "signalDate": "2026-12-09",
+    "close": 4323.0,
+    "ma_gap_5_25": 4.42,
+    "ma_gap_25_75": 1.65,
+    "high52w_ratio": 100.0,
+    "new_high_days": 8,
+    "turnover_trend_ratio": 1.23,
+    "rsi14": 65.23,
+    "return_20d_signal": 10.87,
+    "score": 85.29,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274366"
+  },
+  {
+    "id": "30460_20261209",
+    "stockCode": "30460",
+    "companyName": "ジンズホールディングス",
+    "signalDate": "2026-12-09",
+    "close": 7360.0,
+    "ma_gap_5_25": 2.88,
+    "ma_gap_25_75": 7.78,
+    "high52w_ratio": 100.0,
+    "new_high_days": 5,
+    "turnover_trend_ratio": 1.3,
+    "rsi14": 67.23,
+    "return_20d_signal": 10.84,
+    "score": 84.97,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274368"
+  },
+  {
+    "id": "37080_20261209",
+    "stockCode": "37080",
+    "companyName": "特種東海製紙",
+    "signalDate": "2026-12-09",
+    "close": 2347.0,
+    "ma_gap_5_25": 4.64,
+    "ma_gap_25_75": 2.34,
+    "high52w_ratio": 100.0,
+    "new_high_days": 9,
+    "turnover_trend_ratio": 1.04,
+    "rsi14": 65.14,
+    "return_20d_signal": 6.68,
+    "score": 84.63,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274370"
+  },
+  {
+    "id": "45440_20261209",
+    "stockCode": "45440",
+    "companyName": "Ｈ．Ｕ．グループホールディングス",
+    "signalDate": "2026-12-09",
+    "close": 4211.0,
+    "ma_gap_5_25": 3.68,
+    "ma_gap_25_75": 7.81,
+    "high52w_ratio": 99.6,
+    "new_high_days": 8,
+    "turnover_trend_ratio": 1.11,
+    "rsi14": 65.64,
+    "return_20d_signal": 5.78,
+    "score": 84.47,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274372"
+  },
+  {
+    "id": "81630_20261209",
+    "stockCode": "81630",
+    "companyName": "ＳＲＳホールディングス",
+    "signalDate": "2026-12-09",
+    "close": 2104.0,
+    "ma_gap_5_25": 7.1,
+    "ma_gap_25_75": 15.94,
+    "high52w_ratio": 98.46,
+    "new_high_days": 8,
+    "turnover_trend_ratio": 1.07,
+    "rsi14": 66.62,
+    "return_20d_signal": 14.35,
+    "score": 84.4,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274375"
+  },
+  {
+    "id": "37740_20261209",
+    "stockCode": "37740",
+    "companyName": "インターネットイニシアティブ",
+    "signalDate": "2026-12-09",
+    "close": 4298.0,
+    "ma_gap_5_25": 6.0,
+    "ma_gap_25_75": 9.24,
+    "high52w_ratio": 100.0,
+    "new_high_days": 6,
+    "turnover_trend_ratio": 1.12,
+    "rsi14": 66.98,
+    "return_20d_signal": 7.29,
+    "score": 84.24,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274378"
+  },
+  {
+    "id": "45070_20261209",
+    "stockCode": "45070",
+    "companyName": "塩野義製薬",
+    "signalDate": "2026-12-09",
+    "close": 3408.0,
+    "ma_gap_5_25": 6.51,
+    "ma_gap_25_75": 7.1,
+    "high52w_ratio": 97.48,
+    "new_high_days": 11,
+    "turnover_trend_ratio": 1.17,
+    "rsi14": 63.79,
+    "return_20d_signal": 12.11,
+    "score": 84.1,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274380"
+  },
+  {
+    "id": "22070_20261209",
+    "stockCode": "22070",
+    "companyName": "ｍｅｉｔｏ",
+    "signalDate": "2026-12-09",
+    "close": 4005.0,
+    "ma_gap_5_25": 9.78,
+    "ma_gap_25_75": 4.24,
+    "high52w_ratio": 97.21,
+    "new_high_days": 6,
+    "turnover_trend_ratio": 1.42,
+    "rsi14": 66.67,
+    "return_20d_signal": 17.62,
+    "score": 84.07,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274382"
+  },
+  {
+    "id": "98310_20261209",
+    "stockCode": "98310",
+    "companyName": "ヤマダホールディングス",
+    "signalDate": "2026-12-09",
+    "close": 839.0,
+    "ma_gap_5_25": 7.41,
+    "ma_gap_25_75": 7.25,
+    "high52w_ratio": 95.4,
+    "new_high_days": 14,
+    "turnover_trend_ratio": 1.33,
+    "rsi14": 61.16,
+    "return_20d_signal": 13.64,
+    "score": 83.26,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274384"
+  },
+  {
+    "id": "48470_20261209",
+    "stockCode": "48470",
+    "companyName": "インテリジェント　ウェイブ",
+    "signalDate": "2026-12-09",
+    "close": 1646.0,
+    "ma_gap_5_25": 3.02,
+    "ma_gap_25_75": 5.76,
+    "high52w_ratio": 100.0,
+    "new_high_days": 8,
+    "turnover_trend_ratio": 1.17,
+    "rsi14": 63.22,
+    "return_20d_signal": 6.68,
+    "score": 82.13,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274386"
+  },
+  {
+    "id": "37650_20261209",
+    "stockCode": "37650",
+    "companyName": "ガンホー・オンライン・エンターテイメント",
+    "signalDate": "2026-12-09",
+    "close": 2715.0,
+    "ma_gap_5_25": 2.43,
+    "ma_gap_25_75": 2.66,
+    "high52w_ratio": 100.0,
+    "new_high_days": 4,
+    "turnover_trend_ratio": 1.19,
+    "rsi14": 66.44,
+    "return_20d_signal": 10.14,
+    "score": 81.89,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274388"
+  },
+  {
+    "id": "29080_20261209",
+    "stockCode": "29080",
+    "companyName": "フジッコ",
+    "signalDate": "2026-12-09",
+    "close": 1659.0,
+    "ma_gap_5_25": 1.84,
+    "ma_gap_25_75": 0.17,
+    "high52w_ratio": 100.0,
+    "new_high_days": 7,
+    "turnover_trend_ratio": 1.19,
+    "rsi14": 63.5,
+    "return_20d_signal": 4.14,
+    "score": 81.59,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274391"
+  },
+  {
+    "id": "46800_20261209",
+    "stockCode": "46800",
+    "companyName": "ラウンドワン",
+    "signalDate": "2026-12-09",
+    "close": 1521.0,
+    "ma_gap_5_25": 4.93,
+    "ma_gap_25_75": 6.64,
+    "high52w_ratio": 100.0,
+    "new_high_days": 5,
+    "turnover_trend_ratio": 1.12,
+    "rsi14": 65.24,
+    "return_20d_signal": 15.05,
+    "score": 80.96,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274393"
+  },
+  {
+    "id": "39160_20261209",
+    "stockCode": "39160",
+    "companyName": "デジタル・インフォメーション・テクノロジー",
+    "signalDate": "2026-12-09",
+    "close": 1156.0,
+    "ma_gap_5_25": 6.66,
+    "ma_gap_25_75": 5.28,
+    "high52w_ratio": 99.23,
+    "new_high_days": 7,
+    "turnover_trend_ratio": 1.15,
+    "rsi14": 63.7,
+    "return_20d_signal": 12.34,
+    "score": 80.84,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274395"
+  },
+  {
+    "id": "37620_20261209",
+    "stockCode": "37620",
+    "companyName": "テクマトリックス",
+    "signalDate": "2026-12-09",
+    "close": 3585.0,
+    "ma_gap_5_25": 7.45,
+    "ma_gap_25_75": 10.44,
+    "high52w_ratio": 96.5,
+    "new_high_days": 6,
+    "turnover_trend_ratio": 1.25,
+    "rsi14": 65.28,
+    "return_20d_signal": 13.63,
+    "score": 80.36,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274397"
+  },
+  {
+    "id": "75540_20261209",
+    "stockCode": "75540",
+    "companyName": "幸楽苑",
+    "signalDate": "2026-12-09",
+    "close": 1270.0,
+    "ma_gap_5_25": 2.15,
+    "ma_gap_25_75": 3.35,
+    "high52w_ratio": 99.61,
+    "new_high_days": 8,
+    "turnover_trend_ratio": 1.1,
+    "rsi14": 62.21,
+    "return_20d_signal": 3.34,
+    "score": 79.94,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274399"
+  },
+  {
+    "id": "96780_20261209",
+    "stockCode": "96780",
+    "companyName": "カナモト",
+    "signalDate": "2026-12-09",
+    "close": 6060.0,
+    "ma_gap_5_25": 3.43,
+    "ma_gap_25_75": 2.17,
+    "high52w_ratio": 98.22,
+    "new_high_days": 3,
+    "turnover_trend_ratio": 1.5,
+    "rsi14": 64.84,
+    "return_20d_signal": 6.5,
+    "score": 79.86,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274402"
+  },
+  {
+    "id": "21170_20261209",
+    "stockCode": "21170",
+    "companyName": "ウェルネオシュガー",
+    "signalDate": "2026-12-09",
+    "close": 2930.0,
+    "ma_gap_5_25": 3.5,
+    "ma_gap_25_75": 0.17,
+    "high52w_ratio": 99.73,
+    "new_high_days": 6,
+    "turnover_trend_ratio": 1.13,
+    "rsi14": 63.29,
+    "return_20d_signal": 6.12,
+    "score": 79.51,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274404"
+  },
+  {
+    "id": "64130_20261209",
+    "stockCode": "64130",
+    "companyName": "理想科学工業",
+    "signalDate": "2026-12-09",
+    "close": 1161.0,
+    "ma_gap_5_25": 2.03,
+    "ma_gap_25_75": 2.52,
+    "high52w_ratio": 99.32,
+    "new_high_days": 6,
+    "turnover_trend_ratio": 1.0,
+    "rsi14": 64.28,
+    "return_20d_signal": 3.94,
+    "score": 79.34,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274406"
+  },
+  {
+    "id": "95430_20261209",
+    "stockCode": "95430",
+    "companyName": "静岡ガス",
+    "signalDate": "2026-12-09",
+    "close": 1456.0,
+    "ma_gap_5_25": 3.51,
+    "ma_gap_25_75": 4.18,
+    "high52w_ratio": 99.18,
+    "new_high_days": 8,
+    "turnover_trend_ratio": 1.18,
+    "rsi14": 61.25,
+    "return_20d_signal": 7.14,
+    "score": 79.07,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274408"
+  },
+  {
+    "id": "80430_20261209",
+    "stockCode": "80430",
+    "companyName": "スターゼン",
+    "signalDate": "2026-12-09",
+    "close": 1694.0,
+    "ma_gap_5_25": 3.83,
+    "ma_gap_25_75": 3.83,
+    "high52w_ratio": 99.76,
+    "new_high_days": 5,
+    "turnover_trend_ratio": 1.08,
+    "rsi14": 63.71,
+    "return_20d_signal": 8.24,
+    "score": 78.56,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274411"
+  },
+  {
+    "id": "74830_20261209",
+    "stockCode": "74830",
+    "companyName": "ドウシシャ",
+    "signalDate": "2026-12-09",
+    "close": 3195.0,
+    "ma_gap_5_25": 3.74,
+    "ma_gap_25_75": 0.25,
+    "high52w_ratio": 99.38,
+    "new_high_days": 6,
+    "turnover_trend_ratio": 1.27,
+    "rsi14": 61.24,
+    "return_20d_signal": 6.64,
+    "score": 77.74,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274413"
+  },
+  {
+    "id": "36970_20261209",
+    "stockCode": "36970",
+    "companyName": "ＳＨＩＦＴ",
+    "signalDate": "2026-12-09",
+    "close": 1248.0,
+    "ma_gap_5_25": 9.81,
+    "ma_gap_25_75": 12.12,
+    "high52w_ratio": 97.84,
+    "new_high_days": 4,
+    "turnover_trend_ratio": 1.41,
+    "rsi14": 62.89,
+    "return_20d_signal": 10.05,
+    "score": 77.55,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274415"
+  },
+  {
+    "id": "60890_20261209",
+    "stockCode": "60890",
+    "companyName": "ウィルグループ",
+    "signalDate": "2026-12-09",
+    "close": 1240.0,
+    "ma_gap_5_25": 1.44,
+    "ma_gap_25_75": 2.95,
+    "high52w_ratio": 100.0,
+    "new_high_days": 6,
+    "turnover_trend_ratio": 1.01,
+    "rsi14": 62.34,
+    "return_20d_signal": 2.9,
+    "score": 77.55,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274416"
+  },
+  {
+    "id": "47680_20261209",
+    "stockCode": "47680",
+    "companyName": "大塚商会",
+    "signalDate": "2026-12-09",
+    "close": 4285.0,
+    "ma_gap_5_25": 7.98,
+    "ma_gap_25_75": 1.87,
+    "high52w_ratio": 95.1,
+    "new_high_days": 9,
+    "turnover_trend_ratio": 1.04,
+    "rsi14": 62.63,
+    "return_20d_signal": 15.22,
+    "score": 77.39,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274418"
+  },
+  {
+    "id": "25930_20261209",
+    "stockCode": "25930",
+    "companyName": "伊藤園",
+    "signalDate": "2026-12-09",
+    "close": 3540.0,
+    "ma_gap_5_25": 4.52,
+    "ma_gap_25_75": 5.47,
+    "high52w_ratio": 98.25,
+    "new_high_days": 6,
+    "turnover_trend_ratio": 1.35,
+    "rsi14": 60.72,
+    "return_20d_signal": 5.08,
+    "score": 76.82,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274421"
+  },
+  {
+    "id": "29100_20261209",
+    "stockCode": "29100",
+    "companyName": "ロック・フィールド",
+    "signalDate": "2026-12-09",
+    "close": 1440.0,
+    "ma_gap_5_25": 3.26,
+    "ma_gap_25_75": 0.3,
+    "high52w_ratio": 98.03,
+    "new_high_days": 6,
+    "turnover_trend_ratio": 1.5,
+    "rsi14": 59.9,
+    "return_20d_signal": 4.58,
+    "score": 76.8,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274423"
+  },
+  {
+    "id": "40530_20261209",
+    "stockCode": "40530",
+    "companyName": "Ｓｕｎ　Ａｓｔｅｒｉｓｋ",
+    "signalDate": "2026-12-09",
+    "close": 608.0,
+    "ma_gap_5_25": 4.49,
+    "ma_gap_25_75": 7.6,
+    "high52w_ratio": 100.0,
+    "new_high_days": 4,
+    "turnover_trend_ratio": 1.26,
+    "rsi14": 61.84,
+    "return_20d_signal": 6.11,
+    "score": 76.78,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274425"
+  },
+  {
+    "id": "79470_20261209",
+    "stockCode": "79470",
+    "companyName": "エフピコ",
+    "signalDate": "2026-12-09",
+    "close": 3255.0,
+    "ma_gap_5_25": 3.4,
+    "ma_gap_25_75": 7.86,
+    "high52w_ratio": 98.94,
+    "new_high_days": 4,
+    "turnover_trend_ratio": 1.1,
+    "rsi14": 63.43,
+    "return_20d_signal": 2.52,
+    "score": 76.63,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274427"
+  },
+  {
+    "id": "18700_20261209",
+    "stockCode": "18700",
+    "companyName": "矢作建設工業",
+    "signalDate": "2026-12-09",
+    "close": 2211.0,
+    "ma_gap_5_25": 2.61,
+    "ma_gap_25_75": 0.73,
+    "high52w_ratio": 98.35,
+    "new_high_days": 7,
+    "turnover_trend_ratio": 1.01,
+    "rsi14": 60.32,
+    "return_20d_signal": 7.23,
+    "score": 74.82,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274429"
+  },
+  {
+    "id": "39500_20261209",
+    "stockCode": "39500",
+    "companyName": "ザ・パック",
+    "signalDate": "2026-12-09",
+    "close": 1585.0,
+    "ma_gap_5_25": 2.34,
+    "ma_gap_25_75": 3.56,
+    "high52w_ratio": 97.9,
+    "new_high_days": 7,
+    "turnover_trend_ratio": 1.27,
+    "rsi14": 57.71,
+    "return_20d_signal": 4.14,
+    "score": 73.2,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274430"
+  },
+  {
+    "id": "94010_20261209",
+    "stockCode": "94010",
+    "companyName": "ＴＢＳホールディングス",
+    "signalDate": "2026-12-09",
+    "close": 6455.0,
+    "ma_gap_5_25": 2.15,
+    "ma_gap_25_75": 4.25,
+    "high52w_ratio": 99.12,
+    "new_high_days": 5,
+    "turnover_trend_ratio": 1.26,
+    "rsi14": 58.41,
+    "return_20d_signal": 4.87,
+    "score": 72.93,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274432"
+  },
+  {
+    "id": "97900_20261209",
+    "stockCode": "97900",
+    "companyName": "福井コンピュータホールディングス",
+    "signalDate": "2026-12-09",
+    "close": 3190.0,
+    "ma_gap_5_25": 3.14,
+    "ma_gap_25_75": 0.74,
+    "high52w_ratio": 97.7,
+    "new_high_days": 6,
+    "turnover_trend_ratio": 1.19,
+    "rsi14": 58.71,
+    "return_20d_signal": 4.08,
+    "score": 72.73,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274434"
+  },
+  {
+    "id": "96720_20261209",
+    "stockCode": "96720",
+    "companyName": "東京都競馬",
+    "signalDate": "2026-12-09",
+    "close": 5210.0,
+    "ma_gap_5_25": 0.7,
+    "ma_gap_25_75": 3.28,
+    "high52w_ratio": 99.24,
+    "new_high_days": 3,
+    "turnover_trend_ratio": 1.1,
+    "rsi14": 59.1,
+    "return_20d_signal": 1.76,
+    "score": 70.64,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274435"
+  },
+  {
+    "id": "26640_20261209",
+    "stockCode": "26640",
+    "companyName": "カワチ薬品",
+    "signalDate": "2026-12-09",
+    "close": 4210.0,
+    "ma_gap_5_25": 2.0,
+    "ma_gap_25_75": 4.8,
+    "high52w_ratio": 99.29,
+    "new_high_days": 4,
+    "turnover_trend_ratio": 1.01,
+    "rsi14": 58.18,
+    "return_20d_signal": 2.31,
+    "score": 69.85,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274437"
+  },
+  {
+    "id": "18850_20261209",
+    "stockCode": "18850",
+    "companyName": "東亜建設工業",
+    "signalDate": "2026-12-09",
+    "close": 2376.0,
+    "ma_gap_5_25": 7.94,
+    "ma_gap_25_75": 4.25,
+    "high52w_ratio": 95.69,
+    "new_high_days": 3,
+    "turnover_trend_ratio": 1.05,
+    "rsi14": 60.13,
+    "return_20d_signal": 3.85,
+    "score": 68.93,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274440"
+  },
+  {
+    "id": "78740_20261209",
+    "stockCode": "78740",
+    "companyName": "レック",
+    "signalDate": "2026-12-09",
+    "close": 990.0,
+    "ma_gap_5_25": 2.11,
+    "ma_gap_25_75": 0.54,
+    "high52w_ratio": 97.25,
+    "new_high_days": 3,
+    "turnover_trend_ratio": 1.06,
+    "rsi14": 58.21,
+    "return_20d_signal": 4.1,
+    "score": 67.86,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274442"
+  },
+  {
+    "id": "79420_20261209",
+    "stockCode": "79420",
+    "companyName": "ＪＳＰ",
+    "signalDate": "2026-12-09",
+    "close": 3205.0,
+    "ma_gap_5_25": 4.51,
+    "ma_gap_25_75": 1.87,
+    "high52w_ratio": 96.1,
+    "new_high_days": 4,
+    "turnover_trend_ratio": 1.08,
+    "rsi14": 57.83,
+    "return_20d_signal": 4.57,
+    "score": 67.71,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274443"
+  },
+  {
+    "id": "33870_20261209",
+    "stockCode": "33870",
+    "companyName": "クリエイト・レストランツ・ホールディングス",
+    "signalDate": "2026-12-09",
+    "close": 877.0,
+    "ma_gap_5_25": 2.51,
+    "ma_gap_25_75": 7.22,
+    "high52w_ratio": 96.27,
+    "new_high_days": 3,
+    "turnover_trend_ratio": 1.02,
+    "rsi14": 55.4,
+    "return_20d_signal": 4.65,
+    "score": 63.69,
+    "outcome": null,
+    "loggedAt": "2026-12-10T00:25:13.274445"
   }
 ]
