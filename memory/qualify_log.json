@@ -1,311 +1,5 @@
 [
   {
-    "stockCode": "79560",
-    "companyName": "ピジョン",
-    "mode": "SHORT_TERM",
-    "scanDate": "2026-11-05",
-    "close": 2146.5,
-    "prevClose": 2055.5,
-    "priceChangePct": 4.43,
-    "turnover": 3377757350,
-    "avgTurnover25d": 1831858470.0,
-    "turnoverRatio": 1.84,
-    "score": 8.16,
-    "stage1": {
-      "turnoverSustained": true,
-      "priceSustained": true,
-      "stage1Pass": true,
-      "surgeTurnover": 3377757350.0,
-      "avgPostTurnover": 0.0,
-      "turnoverSustainRate": 0.0,
-      "surgeClose": 2146.5,
-      "latestClose": 2146.5,
-      "priceChangeAfterSurge": 0.0,
-      "daysChecked": 0,
-      "reason": "急騰後データなし（最新日）→ 保留通過"
-    },
-    "stage2": {
-      "structuralChange": null,
-      "confidence": "low",
-      "comment": "判定結果なし",
-      "whyCategory": "不明",
-      "entryTiming": "day2_watch",
-      "surgeReason": "",
-      "stage2Available": false
-    },
-    "surgeReason": "",
-    "whyCategory": "不明",
-    "entryTiming": "day2_watch",
-    "qualifyResult": "様子見",
-    "outcome": {
-      "status": "recorded",
-      "entryPrice": 2196.5,
-      "entryDate": "2026-11-06",
-      "exitPrice": 2363.0,
-      "exitDate": "2026-11-19",
-      "returnPct": 7.58,
-      "isWin": true,
-      "recordedAt": "2026-11-20T02:42:42.773587"
-    },
-    "volume_pattern": "early",
-    "qualifiedAt": "2026-11-06T01:59:47.103906"
-  },
-  {
-    "stockCode": "38630",
-    "companyName": "日本製紙",
-    "mode": "SHORT_TERM",
-    "scanDate": "2026-11-05",
-    "close": 1299.0,
-    "prevClose": 1236.0,
-    "priceChangePct": 5.1,
-    "turnover": 1197255400,
-    "avgTurnover25d": 750714280.0,
-    "turnoverRatio": 1.59,
-    "score": 8.13,
-    "stage1": {
-      "turnoverSustained": true,
-      "priceSustained": true,
-      "stage1Pass": true,
-      "surgeTurnover": 1197255400.0,
-      "avgPostTurnover": 0.0,
-      "turnoverSustainRate": 0.0,
-      "surgeClose": 1299.0,
-      "latestClose": 1299.0,
-      "priceChangeAfterSurge": 0.0,
-      "daysChecked": 0,
-      "reason": "急騰後データなし（最新日）→ 保留通過"
-    },
-    "stage2": {
-      "structuralChange": null,
-      "confidence": "low",
-      "comment": "判定結果なし",
-      "whyCategory": "不明",
-      "entryTiming": "day2_watch",
-      "surgeReason": "",
-      "stage2Available": false
-    },
-    "surgeReason": "",
-    "whyCategory": "不明",
-    "entryTiming": "day2_watch",
-    "qualifyResult": "様子見",
-    "outcome": {
-      "status": "recorded",
-      "entryPrice": 1275.0,
-      "entryDate": "2026-11-06",
-      "exitPrice": 1253.0,
-      "exitDate": "2026-11-19",
-      "returnPct": -1.73,
-      "isWin": false,
-      "recordedAt": "2026-11-20T02:42:42.781056"
-    },
-    "volume_pattern": "early",
-    "qualifiedAt": "2026-11-06T01:59:47.103908"
-  },
-  {
-    "stockCode": "48480",
-    "companyName": "フルキャストホールディングス",
-    "mode": "SHORT_TERM",
-    "scanDate": "2026-11-05",
-    "close": 1924.0,
-    "prevClose": 1850.0,
-    "priceChangePct": 4.0,
-    "turnover": 251849100,
-    "avgTurnover25d": 123883524.0,
-    "turnoverRatio": 2.03,
-    "score": 8.13,
-    "stage1": {
-      "turnoverSustained": true,
-      "priceSustained": true,
-      "stage1Pass": true,
-      "surgeTurnover": 251849100.0,
-      "avgPostTurnover": 0.0,
-      "turnoverSustainRate": 0.0,
-      "surgeClose": 1924.0,
-      "latestClose": 1924.0,
-      "priceChangeAfterSurge": 0.0,
-      "daysChecked": 0,
-      "reason": "急騰後データなし（最新日）→ 保留通過"
-    },
-    "stage2": {
-      "structuralChange": null,
-      "confidence": "low",
-      "comment": "判定結果なし",
-      "whyCategory": "不明",
-      "entryTiming": "day2_watch",
-      "surgeReason": "",
-      "stage2Available": false
-    },
-    "surgeReason": "",
-    "whyCategory": "不明",
-    "entryTiming": "day2_watch",
-    "qualifyResult": "様子見",
-    "outcome": {
-      "status": "recorded",
-      "entryPrice": 1886.0,
-      "entryDate": "2026-11-06",
-      "exitPrice": 1810.0,
-      "exitDate": "2026-11-19",
-      "returnPct": -4.03,
-      "isWin": false,
-      "recordedAt": "2026-11-20T02:42:42.788814"
-    },
-    "volume_pattern": "early",
-    "qualifiedAt": "2026-11-06T01:59:47.103909"
-  },
-  {
-    "stockCode": "94130",
-    "companyName": "テレビ東京ホールディングス",
-    "mode": "SHORT_TERM",
-    "scanDate": "2026-11-05",
-    "close": 3435.0,
-    "prevClose": 3290.0,
-    "priceChangePct": 4.41,
-    "turnover": 465598000,
-    "avgTurnover25d": 252805000.0,
-    "turnoverRatio": 1.84,
-    "score": 8.12,
-    "stage1": {
-      "turnoverSustained": true,
-      "priceSustained": true,
-      "stage1Pass": true,
-      "surgeTurnover": 465598000.0,
-      "avgPostTurnover": 0.0,
-      "turnoverSustainRate": 0.0,
-      "surgeClose": 3435.0,
-      "latestClose": 3435.0,
-      "priceChangeAfterSurge": 0.0,
-      "daysChecked": 0,
-      "reason": "急騰後データなし（最新日）→ 保留通過"
-    },
-    "stage2": {
-      "structuralChange": null,
-      "confidence": "low",
-      "comment": "判定結果なし",
-      "whyCategory": "不明",
-      "entryTiming": "day2_watch",
-      "surgeReason": "",
-      "stage2Available": false
-    },
-    "surgeReason": "",
-    "whyCategory": "不明",
-    "entryTiming": "day2_watch",
-    "qualifyResult": "様子見",
-    "outcome": {
-      "status": "recorded",
-      "entryPrice": 3295.0,
-      "entryDate": "2026-11-06",
-      "exitPrice": 3655.0,
-      "exitDate": "2026-11-19",
-      "returnPct": 10.93,
-      "isWin": true,
-      "recordedAt": "2026-11-20T02:42:42.796476"
-    },
-    "volume_pattern": "early",
-    "qualifiedAt": "2026-11-06T01:59:47.103910"
-  },
-  {
-    "stockCode": "90070",
-    "companyName": "小田急電鉄",
-    "mode": "SHORT_TERM",
-    "scanDate": "2026-11-05",
-    "close": 1850.0,
-    "prevClose": 1765.0,
-    "priceChangePct": 4.82,
-    "turnover": 3653857900,
-    "avgTurnover25d": 2176318510.0,
-    "turnoverRatio": 1.68,
-    "score": 8.09,
-    "stage1": {
-      "turnoverSustained": true,
-      "priceSustained": true,
-      "stage1Pass": true,
-      "surgeTurnover": 3653857900.0,
-      "avgPostTurnover": 0.0,
-      "turnoverSustainRate": 0.0,
-      "surgeClose": 1850.0,
-      "latestClose": 1850.0,
-      "priceChangeAfterSurge": 0.0,
-      "daysChecked": 0,
-      "reason": "急騰後データなし（最新日）→ 保留通過"
-    },
-    "stage2": {
-      "structuralChange": null,
-      "confidence": "low",
-      "comment": "判定結果なし",
-      "whyCategory": "不明",
-      "entryTiming": "day2_watch",
-      "surgeReason": "",
-      "stage2Available": false
-    },
-    "surgeReason": "",
-    "whyCategory": "不明",
-    "entryTiming": "day2_watch",
-    "qualifyResult": "様子見",
-    "outcome": {
-      "status": "recorded",
-      "entryPrice": 1830.0,
-      "entryDate": "2026-11-06",
-      "exitPrice": 1792.5,
-      "exitDate": "2026-11-19",
-      "returnPct": -2.05,
-      "isWin": false,
-      "recordedAt": "2026-11-20T02:42:42.803982"
-    },
-    "volume_pattern": "early",
-    "qualifiedAt": "2026-11-06T01:59:47.103911"
-  },
-  {
-    "stockCode": "98610",
-    "companyName": "吉野家ホールディングス",
-    "mode": "SHORT_TERM",
-    "scanDate": "2026-11-05",
-    "close": 4835.0,
-    "prevClose": 4592.0,
-    "priceChangePct": 5.29,
-    "turnover": 3625177300,
-    "avgTurnover25d": 2373122536.0,
-    "turnoverRatio": 1.53,
-    "score": 8.08,
-    "stage1": {
-      "turnoverSustained": true,
-      "priceSustained": true,
-      "stage1Pass": true,
-      "surgeTurnover": 3625177300.0,
-      "avgPostTurnover": 0.0,
-      "turnoverSustainRate": 0.0,
-      "surgeClose": 4835.0,
-      "latestClose": 4835.0,
-      "priceChangeAfterSurge": 0.0,
-      "daysChecked": 0,
-      "reason": "急騰後データなし（最新日）→ 保留通過"
-    },
-    "stage2": {
-      "structuralChange": null,
-      "confidence": "low",
-      "comment": "判定結果なし",
-      "whyCategory": "不明",
-      "entryTiming": "day2_watch",
-      "surgeReason": "",
-      "stage2Available": false
-    },
-    "surgeReason": "",
-    "whyCategory": "不明",
-    "entryTiming": "day2_watch",
-    "qualifyResult": "様子見",
-    "outcome": {
-      "status": "recorded",
-      "entryPrice": 4730.0,
-      "entryDate": "2026-11-06",
-      "exitPrice": 4964.0,
-      "exitDate": "2026-11-19",
-      "returnPct": 4.95,
-      "isWin": true,
-      "recordedAt": "2026-11-20T02:42:42.811544"
-    },
-    "volume_pattern": "early",
-    "qualifiedAt": "2026-11-06T01:59:47.103912"
-  },
-  {
     "stockCode": "78460",
     "companyName": "パイロットコーポレーション",
     "mode": "SHORT_TERM",
@@ -25537,7 +25231,16 @@
     "whyCategory": "資本提携・M&A",
     "entryTiming": "day2_go",
     "qualifyResult": "継続",
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "entryPrice": 1017.0,
+      "entryDate": "2026-11-27",
+      "exitPrice": 1015.0,
+      "exitDate": "2026-12-10",
+      "returnPct": -0.2,
+      "isWin": false,
+      "recordedAt": "2026-12-11T02:56:56.252924"
+    },
     "volume_pattern": "late",
     "qualifiedAt": "2026-11-27T03:57:02.467040"
   },
@@ -25579,7 +25282,16 @@
     "whyCategory": "自社株買い・増配",
     "entryTiming": "day2_skip",
     "qualifyResult": "一時的",
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "entryPrice": 1400.0,
+      "entryDate": "2026-11-27",
+      "exitPrice": 1418.0,
+      "exitDate": "2026-12-10",
+      "returnPct": 1.29,
+      "isWin": true,
+      "recordedAt": "2026-12-11T02:56:56.257114"
+    },
     "volume_pattern": "late",
     "qualifiedAt": "2026-11-27T03:57:02.467052"
   },
@@ -25621,7 +25333,16 @@
     "whyCategory": "決算",
     "entryTiming": "day2_skip",
     "qualifyResult": "一時的",
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "entryPrice": 1128.0,
+      "entryDate": "2026-11-27",
+      "exitPrice": 1173.0,
+      "exitDate": "2026-12-10",
+      "returnPct": 3.99,
+      "isWin": true,
+      "recordedAt": "2026-12-11T02:56:56.261074"
+    },
     "volume_pattern": "early",
     "qualifiedAt": "2026-11-27T03:57:02.467053"
   },
@@ -25663,7 +25384,16 @@
     "whyCategory": "自社株買い・増配",
     "entryTiming": "day2_skip",
     "qualifyResult": "一時的",
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "entryPrice": 2947.0,
+      "entryDate": "2026-11-27",
+      "exitPrice": 2922.0,
+      "exitDate": "2026-12-10",
+      "returnPct": -0.85,
+      "isWin": false,
+      "recordedAt": "2026-12-11T02:56:56.265051"
+    },
     "volume_pattern": "early",
     "qualifiedAt": "2026-11-27T03:57:02.467054"
   },
@@ -25705,7 +25435,16 @@
     "whyCategory": "自社株買い・増配",
     "entryTiming": "day2_skip",
     "qualifyResult": "一時的",
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "entryPrice": 3645.0,
+      "entryDate": "2026-11-27",
+      "exitPrice": 3965.0,
+      "exitDate": "2026-12-10",
+      "returnPct": 8.78,
+      "isWin": true,
+      "recordedAt": "2026-12-11T02:56:56.268980"
+    },
     "volume_pattern": "early",
     "qualifiedAt": "2026-11-27T03:57:02.467055"
   },
@@ -25747,7 +25486,16 @@
     "whyCategory": "決算",
     "entryTiming": "day2_skip",
     "qualifyResult": "一時的",
-    "outcome": null,
+    "outcome": {
+      "status": "recorded",
+      "entryPrice": 3154.0,
+      "entryDate": "2026-11-27",
+      "exitPrice": 3320.0,
+      "exitDate": "2026-12-10",
+      "returnPct": 5.26,
+      "isWin": true,
+      "recordedAt": "2026-12-11T02:56:56.272906"
+    },
     "volume_pattern": "early",
     "qualifiedAt": "2026-11-27T03:57:02.467056"
   },
@@ -31869,19 +31617,19 @@
     "stage2": {
       "structuralChange": true,
       "confidence": "medium",
-      "comment": "通期業績修正＋中間決算発表で+17%急騰、売買代金10倍超",
+      "comment": "通期業績修正＋中間決算発表で+17%の大幅急騰。配当修正も含む複合材料",
       "whyCategory": "業績修正",
       "entryTiming": "day2_skip",
-      "surgeReason": "[決算] 通期業績予想修正＋中間決算発表で急騰",
+      "surgeReason": "[決算] 通期業績上方修正・配当修正・中間決算の複合好材料",
       "stage2Available": true
     },
-    "surgeReason": "[決算] 通期業績予想修正＋中間決算発表で急騰",
+    "surgeReason": "[決算] 通期業績上方修正・配当修正・中間決算の複合好材料",
     "whyCategory": "業績修正",
     "entryTiming": "day2_skip",
     "qualifyResult": "継続",
     "outcome": null,
     "volume_pattern": "late",
-    "qualifiedAt": "2026-12-10T10:07:10.675436"
+    "qualifiedAt": "2026-12-11T02:57:32.243122"
   },
   {
     "stockCode": "81030",
@@ -31911,19 +31659,19 @@
     "stage2": {
       "structuralChange": false,
       "confidence": "low",
-      "comment": "自己株買い＋消却発表も株式売出しで需給影響が複雑",
+      "comment": "自社株買い・消却＋株式売出しで需給・還元の複合材料。売出しは需給悪化懸念",
       "whyCategory": "自社株買い・増配",
       "entryTiming": "day2_skip",
-      "surgeReason": "[開示] 自社株買い・消却発表も株式売出し併存で需給不透明",
+      "surgeReason": "[開示] 自社株取得・消却発表。ただし株式売出しで需給悪化懸念",
       "stage2Available": true
     },
-    "surgeReason": "[開示] 自社株買い・消却発表も株式売出し併存で需給不透明",
+    "surgeReason": "[開示] 自社株取得・消却発表。ただし株式売出しで需給悪化懸念",
     "whyCategory": "自社株買い・増配",
     "entryTiming": "day2_skip",
     "qualifyResult": "一時的",
     "outcome": null,
     "volume_pattern": "late",
-    "qualifiedAt": "2026-12-10T10:07:10.675449"
+    "qualifiedAt": "2026-12-11T02:57:32.243139"
   },
   {
     "stockCode": "65350",
@@ -31953,19 +31701,19 @@
     "stage2": {
       "structuralChange": false,
       "confidence": "low",
-      "comment": "1Q決算発表で+6.9%、内容詳細不明で継続性判断困難",
+      "comment": "1Q決算発表が材料。内容詳細不明で継続性判断困難",
       "whyCategory": "決算",
       "entryTiming": "day2_skip",
-      "surgeReason": "[決算] 1Q決算発表を受け急騰、内容精査が必要",
+      "surgeReason": "[決算] 2027年7月期第1四半期決算発表が上昇材料",
       "stage2Available": true
     },
-    "surgeReason": "[決算] 1Q決算発表を受け急騰、内容精査が必要",
+    "surgeReason": "[決算] 2027年7月期第1四半期決算発表が上昇材料",
     "whyCategory": "決算",
     "entryTiming": "day2_skip",
     "qualifyResult": "一時的",
     "outcome": null,
     "volume_pattern": "late",
-    "qualifiedAt": "2026-12-10T10:07:10.675450"
+    "qualifiedAt": "2026-12-11T02:57:32.243140"
   },
   {
     "stockCode": "29100",
@@ -31995,19 +31743,19 @@
     "stage2": {
       "structuralChange": false,
       "confidence": "low",
-      "comment": "みずほが投資判断引き上げ、アナリスト評価改善が材料",
-      "whyCategory": "ニュース",
-      "entryTiming": "day2_watch",
-      "surgeReason": "[ニュース] みずほ投資判断引き上げ・惣菜株再評価で上昇",
+      "comment": "上期上振れ・通期増額修正＋みずほ投資判断引き上げの複合材料",
+      "whyCategory": "業績修正",
+      "entryTiming": "day2_skip",
+      "surgeReason": "[ニュース] 上期上振れ・通期増額修正とみずほ格上げが材料",
       "stage2Available": true
     },
-    "surgeReason": "[ニュース] みずほ投資判断引き上げ・惣菜株再評価で上昇",
-    "whyCategory": "ニュース",
-    "entryTiming": "day2_watch",
+    "surgeReason": "[ニュース] 上期上振れ・通期増額修正とみずほ格上げが材料",
+    "whyCategory": "業績修正",
+    "entryTiming": "day2_skip",
     "qualifyResult": "一時的",
     "outcome": null,
     "volume_pattern": "late",
-    "qualifiedAt": "2026-12-10T10:07:10.675451"
+    "qualifiedAt": "2026-12-11T02:57:32.243140"
   },
   {
     "stockCode": "77170",
@@ -32037,19 +31785,19 @@
     "stage2": {
       "structuralChange": false,
       "confidence": "low",
-      "comment": "反訴提起のお知らせのみで投資材料としては不明確",
+      "comment": "反訴提起のお知らせのみ。材料として弱く急騰理由の説明力が低い",
       "whyCategory": "不明",
       "entryTiming": "day2_skip",
-      "surgeReason": "[不明] 反訴提起開示のみ、実質的材料特定不可",
+      "surgeReason": "[不明] 反訴提起開示のみ・急騰との因果関係不明",
       "stage2Available": true
     },
-    "surgeReason": "[不明] 反訴提起開示のみ、実質的材料特定不可",
+    "surgeReason": "[不明] 反訴提起開示のみ・急騰との因果関係不明",
     "whyCategory": "不明",
     "entryTiming": "day2_skip",
     "qualifyResult": "一時的",
     "outcome": null,
     "volume_pattern": "late",
-    "qualifiedAt": "2026-12-10T10:07:10.675452"
+    "qualifiedAt": "2026-12-11T02:57:32.243141"
   },
   {
     "stockCode": "75520",
@@ -32077,21 +31825,21 @@
       "reason": "急騰後データなし（最新日）→ 保留通過"
     },
     "stage2": {
-      "structuralChange": false,
-      "confidence": "low",
-      "comment": "ドリームズ子会社化発表がM&A材料、継続性は不透明",
+      "structuralChange": true,
+      "confidence": "medium",
+      "comment": "ドリームズ子会社化のM&A発表。規模・シナジー次第で中長期的成長期待",
       "whyCategory": "資本提携・M&A",
       "entryTiming": "day2_watch",
-      "surgeReason": "[開示] ドリームズ株式取得・子会社化のM&A発表で急騰",
+      "surgeReason": "[開示] ドリームズ株式取得・子会社化のM&A発表が材料",
       "stage2Available": true
     },
-    "surgeReason": "[開示] ドリームズ株式取得・子会社化のM&A発表で急騰",
+    "surgeReason": "[開示] ドリームズ株式取得・子会社化のM&A発表が材料",
     "whyCategory": "資本提携・M&A",
     "entryTiming": "day2_watch",
-    "qualifyResult": "一時的",
+    "qualifyResult": "継続",
     "outcome": null,
     "volume_pattern": "early",
-    "qualifiedAt": "2026-12-10T10:07:10.675453"
+    "qualifiedAt": "2026-12-11T02:57:32.243142"
   },
   {
     "stockCode": "80700",
@@ -32119,21 +31867,21 @@
       "reason": "急騰後データなし（最新日）→ 保留通過"
     },
     "stage2": {
-      "structuralChange": true,
-      "confidence": "medium",
-      "comment": "筆頭株主・西華産業が追加取得し持分法適用会社化が需給材料",
-      "whyCategory": "需給",
+      "structuralChange": false,
+      "confidence": "low",
+      "comment": "西華産業が持分法適用会社化＋再エネ損失・増配維持の混在材料",
+      "whyCategory": "資本提携・M&A",
       "entryTiming": "day2_watch",
-      "surgeReason": "[ニュース] 西華産業が持分法適用会社化決定、需給改善期待",
+      "surgeReason": "[ニュース] 西華産業が持分法適用会社化決定・増配維持が材料",
       "stage2Available": true
     },
-    "surgeReason": "[ニュース] 西華産業が持分法適用会社化決定、需給改善期待",
-    "whyCategory": "需給",
+    "surgeReason": "[ニュース] 西華産業が持分法適用会社化決定・増配維持が材料",
+    "whyCategory": "資本提携・M&A",
     "entryTiming": "day2_watch",
-    "qualifyResult": "継続",
+    "qualifyResult": "一時的",
     "outcome": null,
     "volume_pattern": "early",
-    "qualifiedAt": "2026-12-10T10:07:10.675453"
+    "qualifiedAt": "2026-12-11T02:57:32.243143"
   },
   {
     "stockCode": "72360",
@@ -32163,19 +31911,19 @@
     "stage2": {
       "structuralChange": false,
       "confidence": "low",
-      "comment": "4期連続増配・配当利回り9.8%発表、欧州テーマも加わる",
-      "whyCategory": "自社株買い・増配",
+      "comment": "欧州EV規制緩和期待テーマと米国事業思惑。実態を伴わないテーマ相乗り",
+      "whyCategory": "テーマ相乗り",
       "entryTiming": "day2_skip",
-      "surgeReason": "[ニュース] 4期連続増配・配当利回り9.8%と欧州テーマで上昇",
+      "surgeReason": "[ニュース] 欧州EV規制緩和・米国事業思惑のテーマ相乗り",
       "stage2Available": true
     },
-    "surgeReason": "[ニュース] 4期連続増配・配当利回り9.8%と欧州テーマで上昇",
-    "whyCategory": "自社株買い・増配",
+    "surgeReason": "[ニュース] 欧州EV規制緩和・米国事業思惑のテーマ相乗り",
+    "whyCategory": "テーマ相乗り",
     "entryTiming": "day2_skip",
     "qualifyResult": "一時的",
     "outcome": null,
     "volume_pattern": "early",
-    "qualifiedAt": "2026-12-10T10:07:10.675457"
+    "qualifiedAt": "2026-12-11T02:57:32.243147"
   },
   {
     "stockCode": "42490",
@@ -32205,19 +31953,19 @@
     "stage2": {
       "structuralChange": false,
       "confidence": "low",
-      "comment": "売出価格決定開示のみ、需給悪化懸念で上昇理由が不明確",
+      "comment": "売出価格決定のお知らせ。需給悪化要因であり本来は下押し材料",
       "whyCategory": "需給",
       "entryTiming": "day2_skip",
-      "surgeReason": "[不明] 売出価格決定開示のみ、実質材料特定不可",
+      "surgeReason": "[開示] 売出価格決定。需給悪化懸念で急騰理由との整合性不明",
       "stage2Available": true
     },
-    "surgeReason": "[不明] 売出価格決定開示のみ、実質材料特定不可",
+    "surgeReason": "[開示] 売出価格決定。需給悪化懸念で急騰理由との整合性不明",
     "whyCategory": "需給",
     "entryTiming": "day2_skip",
     "qualifyResult": "一時的",
     "outcome": null,
     "volume_pattern": "early",
-    "qualifiedAt": "2026-12-10T10:07:10.675458"
+    "qualifiedAt": "2026-12-11T02:57:32.243148"
   },
   {
     "stockCode": "212A0",
@@ -32245,21 +31993,21 @@
       "reason": "急騰後データなし（最新日）→ 保留通過"
     },
     "stage2": {
-      "structuralChange": true,
+      "structuralChange": false,
       "confidence": "low",
-      "comment": "業績・配当予想上方修正発表で続伸、フィットネス拡大期待",
-      "whyCategory": "業績修正",
+      "comment": "個人情報漏えい開示はネガティブ材料。急騰との因果関係不明・材料特定不可",
+      "whyCategory": "不明",
       "entryTiming": "day2_skip",
-      "surgeReason": "[ニュース] 業績・配当予想上方修正発表で大幅続伸",
+      "surgeReason": "[不明] 材料特定不可・要確認",
       "stage2Available": true
     },
-    "surgeReason": "[ニュース] 業績・配当予想上方修正発表で大幅続伸",
-    "whyCategory": "業績修正",
+    "surgeReason": "[不明] 材料特定不可・要確認",
+    "whyCategory": "不明",
     "entryTiming": "day2_skip",
-    "qualifyResult": "継続",
+    "qualifyResult": "一時的",
     "outcome": null,
     "volume_pattern": "early",
-    "qualifiedAt": "2026-12-10T10:07:10.675459"
+    "qualifiedAt": "2026-12-11T02:57:32.243149"
   },
   {
     "stockCode": "53930",
@@ -32287,20 +32035,20 @@
       "reason": "急騰後データなし（最新日）→ 保留通過"
     },
     "stage2": {
-      "structuralChange": false,
-      "confidence": "low",
-      "comment": "自社株買い・増配＋目標株価増額修正が重なり上昇",
+      "structuralChange": true,
+      "confidence": "medium",
+      "comment": "新規カバレッジ開始＋自社株買い・実質増配・営業利益22%増の複合好材料",
       "whyCategory": "自社株買い・増配",
       "entryTiming": "day2_skip",
-      "surgeReason": "[ニュース] 自社株買い・増配＋目標株価増額修正が複合材料",
+      "surgeReason": "[ニュース] 自社株買い・実質増配・新規カバレッジ開始の複合材料",
       "stage2Available": true
     },
-    "surgeReason": "[ニュース] 自社株買い・増配＋目標株価増額修正が複合材料",
+    "surgeReason": "[ニュース] 自社株買い・実質増配・新規カバレッジ開始の複合材料",
     "whyCategory": "自社株買い・増配",
     "entryTiming": "day2_skip",
-    "qualifyResult": "一時的",
+    "qualifyResult": "継続",
     "outcome": null,
     "volume_pattern": "early",
-    "qualifiedAt": "2026-12-10T10:07:10.675460"
+    "qualifiedAt": "2026-12-11T02:57:32.243150"
   }
 ]
