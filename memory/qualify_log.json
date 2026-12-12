@@ -32079,19 +32079,19 @@
     "stage2": {
       "structuralChange": false,
       "confidence": "medium",
-      "comment": "Q3決算開示＋コミットメントライン契約締結・借入金期限前返済で財務改善示唆",
+      "comment": "3Q決算開示＋コミットメントライン契約と借入期限前返済で財務改善示す",
       "whyCategory": "決算",
       "entryTiming": "day2_watch",
-      "surgeReason": "[決算] Q3決算＋コミットライン契約・借入期限前返済で財務健全化",
+      "surgeReason": "[決算] 3Q決算＋財務体質改善開示が材料、継続性は要確認",
       "stage2Available": true
     },
-    "surgeReason": "[決算] Q3決算＋コミットライン契約・借入期限前返済で財務健全化",
+    "surgeReason": "[決算] 3Q決算＋財務体質改善開示が材料、継続性は要確認",
     "whyCategory": "決算",
     "entryTiming": "day2_watch",
     "qualifyResult": "一時的",
     "outcome": null,
     "volume_pattern": "late",
-    "qualifiedAt": "2026-12-12T02:50:49.856151"
+    "qualifiedAt": "2026-12-12T11:36:14.409932"
   },
   {
     "stockCode": "23250",
@@ -32121,19 +32121,19 @@
     "stage2": {
       "structuralChange": false,
       "confidence": "low",
-      "comment": "新居浜市上工下水道施設包括委託受注が材料候補だが開示は11月で遅行反応",
+      "comment": "新居浜市上下水道包括委託受注が材料候補だが開示は11月で時間差あり",
       "whyCategory": "受注・契約",
       "entryTiming": "day2_skip",
-      "surgeReason": "[ニュース] 上下水道包括委託受注報道が材料も時間差あり継続性不明",
+      "surgeReason": "[ニュース] 上下水道包括委託受注報道、材料鮮度・継続性不明",
       "stage2Available": true
     },
-    "surgeReason": "[ニュース] 上下水道包括委託受注報道が材料も時間差あり継続性不明",
+    "surgeReason": "[ニュース] 上下水道包括委託受注報道、材料鮮度・継続性不明",
     "whyCategory": "受注・契約",
     "entryTiming": "day2_skip",
     "qualifyResult": "一時的",
     "outcome": null,
     "volume_pattern": "late",
-    "qualifiedAt": "2026-12-12T02:50:49.856166"
+    "qualifiedAt": "2026-12-12T11:36:14.409951"
   },
   {
     "stockCode": "96270",
@@ -32162,20 +32162,20 @@
     },
     "stage2": {
       "structuralChange": false,
-      "confidence": "medium",
-      "comment": "中間期決算開示が材料。内容次第だが決算カテゴリの勝率36%でやや弱い",
+      "confidence": "low",
+      "comment": "2Q中間決算開示が材料、内容詳細不明で継続性判断困難",
       "whyCategory": "決算",
-      "entryTiming": "day2_watch",
-      "surgeReason": "[決算] 中間期決算短信開示が急騰トリガー、内容確認が必要",
+      "entryTiming": "day2_skip",
+      "surgeReason": "[決算] 2Q中間決算開示が急騰材料、内容精査要・確信度低",
       "stage2Available": true
     },
-    "surgeReason": "[決算] 中間期決算短信開示が急騰トリガー、内容確認が必要",
+    "surgeReason": "[決算] 2Q中間決算開示が急騰材料、内容精査要・確信度低",
     "whyCategory": "決算",
-    "entryTiming": "day2_watch",
+    "entryTiming": "day2_skip",
     "qualifyResult": "一時的",
     "outcome": null,
     "volume_pattern": "early",
-    "qualifiedAt": "2026-12-12T02:50:49.856167"
+    "qualifiedAt": "2026-12-12T11:36:14.409952"
   },
   {
     "stockCode": "49140",
@@ -32205,18 +32205,18 @@
     "stage2": {
       "structuralChange": false,
       "confidence": "low",
-      "comment": "通期売上上方修正も営業利益据え置き・原材料高が重荷で上値限定的",
-      "whyCategory": "業績修正",
+      "comment": "今期経常23%下方修正の悪材料あり、上昇理由が不明確",
+      "whyCategory": "不明",
       "entryTiming": "day2_skip",
-      "surgeReason": "[決算] 売上上方修正も営業利益据え置き・原材料高40億円が重荷",
+      "surgeReason": "[不明] 下方修正報道あり急騰理由不明・材料特定不可",
       "stage2Available": true
     },
-    "surgeReason": "[決算] 売上上方修正も営業利益据え置き・原材料高40億円が重荷",
-    "whyCategory": "業績修正",
+    "surgeReason": "[不明] 下方修正報道あり急騰理由不明・材料特定不可",
+    "whyCategory": "不明",
     "entryTiming": "day2_skip",
     "qualifyResult": "一時的",
     "outcome": null,
     "volume_pattern": "early",
-    "qualifiedAt": "2026-12-12T02:50:49.856168"
+    "qualifiedAt": "2026-12-12T11:36:14.409953"
   }
 ]
